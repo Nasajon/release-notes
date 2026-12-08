@@ -1,13 +1,23 @@
 {
   "schema_version": 1,
   "release_line": "2602",
-  "latest_build": "2.2602.146.0",
-  "download_url": "https://cdn.nasajon.com.br/instaladores/nsjInstaladorV2_2.2602.146.0.exe",
+  "latest_build": "2.2602.154.0",
+  "download_url": "https://cdn.nasajon.com.br/instaladores/nsjInstaladorV2_2.2602.154.0.exe",
   "modules": [
     {
       "id": "contabil",
       "name": "Contábil",
       "releases": [
+        {
+          "build": "2.2602.154.0",
+          "executable": "2.2602.103.0",
+          "tasks": [
+            {
+              "id": "112562",
+              "description": "Ajuste no campo de conta em Alteração de Lançamentos"
+            }
+          ]
+        },
         {
           "build": "2.2602.146.0",
           "executable": "2.2602.99.0",
@@ -258,6 +268,24 @@
       "id": "financas",
       "name": "Finanças",
       "releases": [
+        {
+          "build": "2.2602.154.0",
+          "executable": "2.2602.151.0",
+          "tasks": [
+            {
+              "id": "112623",
+              "description": "Ajuste no filtro por data do relatório Listagem de Títulos a Pagar"
+            },
+            {
+              "id": "112589",
+              "description": "Ajuste no campo Valor Líquido em Títulos a Pagar"
+            },
+            {
+              "id": "112206",
+              "description": "Ajuste na anexação de notas fiscais em parcelas de títulos"
+            }
+          ]
+        },
         {
           "build": "2.2602.141.0",
           "executable": "2.2602.139.0",
@@ -618,6 +646,20 @@
       "id": "scritta",
       "name": "Scritta",
       "releases": [
+        {
+          "build": "2.2602.154.0",
+          "executable": "2.2602.135.0",
+          "tasks": [
+            {
+              "id": "112178",
+              "description": "Ajuste no Resumo de Cálculo de PIS/COFINS e Consolidação por CST/Alíquota"
+            },
+            {
+              "id": "112523",
+              "description": "Ajuste no envio da folha de salários para o SN/SERPRO"
+            }
+          ]
+        },
         {
           "build": "2.2602.146.0",
           "executable": "2.2602.130.0",
@@ -1060,6 +1102,36 @@
       "id": "persona",
       "name": "Persona",
       "releases": [
+        {
+          "build": "2.2602.154.0",
+          "executable": "2.2602.297.0",
+          "tasks": [
+            {
+              "id": "112618",
+              "description": "Ajuste no cálculo da base de IRRF na folha corretiva"
+            },
+            {
+              "id": "112642",
+              "description": "Ajuste na grade de Campos do Layout de Importação"
+            },
+            {
+              "id": "112487",
+              "description": "Ajuste na Folha de Pagamento Analítica nos kits de relatórios do 13º salário"
+            },
+            {
+              "id": "112542",
+              "description": "Ajuste no Resumo por Rubrica da Folha de Pagamento Consolidada"
+            },
+            {
+              "id": "112528",
+              "description": "Ajuste na aprovação de solicitações de afastamento do Meu RH no Persona"
+            },
+            {
+              "id": "112535",
+              "description": "Ajuste no cálculo da rubrica dedução de INSS sobre licença médica"
+            }
+          ]
+        },
         {
           "build": "2.2602.146.0",
           "executable": "2.2602.286.0",
@@ -3819,6 +3891,16 @@
       "name": "Locações",
       "releases": [
         {
+          "build": "2.2602.141.0",
+          "executable": "2.2602.14.0",
+          "tasks": [
+            {
+              "id": "112368",
+              "description": "Ajuste na requisição ao almoxarifado na conclusão da Ordem de Serviço"
+            }
+          ]
+        },
+        {
           "build": "2.2602.128.0",
           "executable": "2.2602.13.0",
           "tasks": [
@@ -3980,5 +4062,5 @@
       ]
     }
   ],
-  "last_generated_utc": "2026-12-04T17:56:50+00:00"
+  "last_generated_utc": "2026-12-08T22:13:48+00:00"
 }
