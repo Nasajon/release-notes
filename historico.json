@@ -1,0 +1,3984 @@
+{
+  "schema_version": 1,
+  "release_line": "2602",
+  "latest_build": "2.2602.146.0",
+  "download_url": "https://cdn.nasajon.com.br/instaladores/nsjInstaladorV2_2.2602.146.0.exe",
+  "modules": [
+    {
+      "id": "contabil",
+      "name": "Contábil",
+      "releases": [
+        {
+          "build": "2.2602.146.0",
+          "executable": "2.2602.99.0",
+          "tasks": [
+            {
+              "id": "112290",
+              "description": "Ajuste no Resumo SumárioResultado do Balancete Gerencial"
+            },
+            {
+              "id": "112093",
+              "description": "Ajuste na validação do campo Data de Início nas Configurações Gerais do DeRE"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.136.0",
+          "executable": "2.2602.91.0",
+          "tasks": [
+            {
+              "id": "112312",
+              "description": "Ajuste na configuração do PAT"
+            },
+            {
+              "id": "111928",
+              "description": "Ajuste na Importação de Bens no campo Conta de Aquisição"
+            },
+            {
+              "id": "112079",
+              "description": "Ajuste na cópia de configurações e De-Para da Contabilização"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.122.0",
+          "executable": "2.2602.88.0",
+          "tasks": [
+            {
+              "id": "112111",
+              "description": "Ajuste na geração do Lote de Contabilização para o Contábil SQL"
+            },
+            {
+              "id": "112108",
+              "description": "Ajuste no DeRe para inclusão da opção de excluir vínculos do codtrib"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.118.0",
+          "executable": "2.2602.83.0",
+          "tasks": [
+            {
+              "id": "112083",
+              "description": "Ajuste na importação de lançamentos do SPED ECD"
+            },
+            {
+              "id": "112073",
+              "description": "Ajuste no vínculo com referencial"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.113.0",
+          "executable": "2.2602.73.0",
+          "tasks": [
+            {
+              "id": "111967",
+              "description": "Ajuste nas configurações e desdobramentos de contas da DeRE"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.110.0",
+          "executable": "2.2602.69.0",
+          "tasks": [
+            {
+              "id": "111974",
+              "description": "Ajuste no salvamento das Configurações Gerais da DeRE"
+            },
+            {
+              "id": "111975",
+              "description": "Ajuste na exportação do Registro 1011 da DeRE"
+            },
+            {
+              "id": "111967",
+              "description": "Ajuste nas adequações da DeRE no Contábil SQL e Bancos"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.104.0",
+          "executable": "2.2602.59.0",
+          "tasks": [
+            {
+              "id": "111967",
+              "description": "Ajuste na validação de desdobramentos de contas na DeRE"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.95.0",
+          "executable": "2.2602.55.0",
+          "tasks": [
+            {
+              "id": "111597",
+              "description": "Ajuste no tratamento de dígito verificador na importação de ECD"
+            },
+            {
+              "id": "111458",
+              "description": "Ajuste na conciliação de lançamentos contábeis"
+            },
+            {
+              "id": "109278",
+              "description": "Ajuste nas demonstrações contábeis conforme IFRS 18 e NBC TG 51"
+            },
+            {
+              "id": "111565",
+              "description": "Ajuste no relatório de conferência da DeRE no plano de contas"
+            },
+            {
+              "id": "111376",
+              "description": "Ajuste nos lançamentos de prestação de serviços com retenções"
+            },
+            {
+              "id": "111357",
+              "description": "Ajuste na integração de URL e endpoint da API Panda"
+            },
+            {
+              "id": "110904",
+              "description": "Ajuste no histórico do Razão de bens intangíveis"
+            },
+            {
+              "id": "110349",
+              "description": "Ajuste para implementação da obrigação DeRE na Reforma Tributária"
+            },
+            {
+              "id": "111195",
+              "description": "Ajuste no procedimento de reconstrução de códigos reduzidos"
+            },
+            {
+              "id": "110668",
+              "description": "Ajuste nos grupos personalizados do DRE conforme NBC TG 51"
+            },
+            {
+              "id": "111113",
+              "description": "Ajuste na importação do extrato bancário"
+            },
+            {
+              "id": "110788",
+              "description": "Ajuste na depreciação societária de bens"
+            },
+            {
+              "id": "110995",
+              "description": "Ajuste na exibição do relatório de depreciação de bens"
+            },
+            {
+              "id": "110947",
+              "description": "Ajuste na geração de lançamentos contábeis no Importador Bancário"
+            },
+            {
+              "id": "102035",
+              "description": "Ajuste no cadastro de De-para para exibição da descrição da conta"
+            },
+            {
+              "id": "109977",
+              "description": "Ajuste no envio de relatórios por e-mail no Contábil"
+            },
+            {
+              "id": "109088",
+              "description": "Ajuste na listagem de empresas no Contábil SQL"
+            },
+            {
+              "id": "110019",
+              "description": "Ajuste na contabilização do resumo e DARF complementar"
+            },
+            {
+              "id": "110502",
+              "description": "Ajuste no carregamento do Plano de Contas"
+            },
+            {
+              "id": "110610",
+              "description": "Ajuste na consolidação de empresas no Livro Razão"
+            },
+            {
+              "id": "110499",
+              "description": "Ajuste na Demonstração do Fluxo de Caixa - Método Indireto"
+            },
+            {
+              "id": "110290",
+              "description": "Ajuste na exibição do código no Cadastro de Rubricas"
+            },
+            {
+              "id": "110018",
+              "description": "Ajuste no preenchimento da classificação de contas na DMPL"
+            },
+            {
+              "id": "110119",
+              "description": "Ajuste na alteração e conciliação de lançamentos contábeis"
+            },
+            {
+              "id": "110246",
+              "description": "Ajuste na Guia de Imposto Próprio de PIS e COFINS com abertura CST"
+            },
+            {
+              "id": "110058",
+              "description": "Ajuste na cópia do vínculo no Vincular Referencial"
+            },
+            {
+              "id": "110065",
+              "description": "Ajuste na criação de rubricas na contabilização"
+            },
+            {
+              "id": "110189",
+              "description": "Ajuste na integração da API do importador bancário"
+            },
+            {
+              "id": "109822",
+              "description": "Ajuste na emissão do Razão com contrapartida"
+            },
+            {
+              "id": "109785",
+              "description": "Ajuste na importação de extrato bancário OFX"
+            },
+            {
+              "id": "109833",
+              "description": "Ajuste na replicação do LALUR para o LACS"
+            },
+            {
+              "id": "109683",
+              "description": "Ajuste na criação de código reduzido no Plano de Contas"
+            },
+            {
+              "id": "108973",
+              "description": "Ajuste na exibição do endereço nos relatórios contábeis"
+            },
+            {
+              "id": "109799",
+              "description": "Ajuste na exportação em CSV de lançamentos por código reduzido"
+            },
+            {
+              "id": "109246",
+              "description": "Ajuste no menu Análises do Balancete Interativo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "financas",
+      "name": "Finanças",
+      "releases": [
+        {
+          "build": "2.2602.141.0",
+          "executable": "2.2602.139.0",
+          "tasks": [
+            {
+              "id": "112422",
+              "description": "Ajuste na consulta de CNPJ via captcha"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.136.0",
+          "executable": "2.2602.131.0",
+          "tasks": [
+            {
+              "id": "112327",
+              "description": "Ajuste na alteração de usuário no Acesso API"
+            },
+            {
+              "id": "112314",
+              "description": "Ajuste no tipo de transferência PIX no borderô eletrônico Itaú"
+            },
+            {
+              "id": "112281",
+              "description": "Ajuste na exibição do nome do fornecedor no borderô eletrônico"
+            },
+            {
+              "id": "112347",
+              "description": "Ajuste nas APIs para recebimento do código MFA"
+            },
+            {
+              "id": "112252",
+              "description": "Ajuste na baixa de títulos com origem previsão"
+            },
+            {
+              "id": "108384",
+              "description": "Ajuste no salvamento de Títulos de Recebimento"
+            },
+            {
+              "id": "111030",
+              "description": "Ajuste no cálculo do valor final de títulos parcelados no Finanças SQL"
+            },
+            {
+              "id": "111150",
+              "description": "Ajuste na exibição de títulos de folha de pagamento no fluxo de borderô"
+            },
+            {
+              "id": "109826",
+              "description": "Ajuste na permissão para alteração de conta na baixa"
+            },
+            {
+              "id": "110787",
+              "description": "Ajuste na régua de cobrança"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.128.0",
+          "executable": "2.2602.118.0",
+          "tasks": [
+            {
+              "id": "110881",
+              "description": "Ajuste na geração de faturas para títulos de Contrato de Locação"
+            },
+            {
+              "id": "108044",
+              "description": "Ajuste na seleção de múltiplos estabelecimentos no envio de e-mail em lote"
+            },
+            {
+              "id": "111371",
+              "description": "Ajuste no envio de e-mails"
+            },
+            {
+              "id": "110292",
+              "description": "Ajuste no envio de e-mails em lote"
+            },
+            {
+              "id": "81992",
+              "description": "Ajuste no Borderô Eletrônico do Banco SICOOB"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.122.0",
+          "executable": "2.2602.109.0",
+          "tasks": [
+            {
+              "id": "110602",
+              "description": "Ajuste no borderô de folha automatizado"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.118.0",
+          "executable": "2.2602.107.0",
+          "tasks": [
+            {
+              "id": "112056",
+              "description": "Ajuste na consulta de cadastro de empresas pelo CNPJ"
+            },
+            {
+              "id": "112070",
+              "description": "Ajuste no cancelamento de NFS-e de Barueri"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.110.0",
+          "executable": "2.2602.104.0",
+          "tasks": [
+            {
+              "id": "111977",
+              "description": "Ajuste no link da NFSe em SP"
+            },
+            {
+              "id": "111294",
+              "description": "Ajuste no desvínculo de previsões financeiras nos títulos"
+            },
+            {
+              "id": "109114",
+              "description": "Ajuste na leitura do arquivo de retorno de cobrança do Itaú 400"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.104.0",
+          "executable": "2.2602.102.0",
+          "tasks": [
+            {
+              "id": "111819",
+              "description": "Ajuste na geração de títulos de Folha com rateio agrupado"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.97.0",
+          "executable": "2.2602.100.0",
+          "tasks": [
+            {
+              "id": "111861",
+              "description": "Ajuste na alteração de estabelecimento em títulos a pagar"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.95.0",
+          "executable": "2.2602.98.0",
+          "tasks": [
+            {
+              "id": "111713",
+              "description": "Ajuste na geração do Segmento J-52 na remessa CNAB 240 do BTG Pactual"
+            },
+            {
+              "id": "111006",
+              "description": "Ajuste na aba padrão de Configuração de contas do Participante"
+            },
+            {
+              "id": "111599",
+              "description": "Ajuste no preenchimento da Conta Fornecedor em títulos a pagar"
+            },
+            {
+              "id": "111725",
+              "description": "Ajuste no borderô de folha e adiantamento avulso"
+            },
+            {
+              "id": "111733",
+              "description": "Ajuste no processamento do retorno SISPAG"
+            },
+            {
+              "id": "111392",
+              "description": "Ajuste nas classificações e regras em documentos na Controladoria"
+            },
+            {
+              "id": "111661",
+              "description": "Ajuste na apropriação de juros na importação do retorno CNAB 400 Itaú"
+            },
+            {
+              "id": "110857",
+              "description": "Ajuste na exportação de lançamentos para Excel"
+            },
+            {
+              "id": "111617",
+              "description": "Ajuste na geração de borderô de folha por estabelecimento e conta"
+            },
+            {
+              "id": "111507",
+              "description": "Ajuste na atualização de títulos de pagamento com dados do borderô"
+            },
+            {
+              "id": "111606",
+              "description": "Ajuste na remessa de títulos de cobrança para o Banco Safra"
+            },
+            {
+              "id": "109866",
+              "description": "Ajuste no retorno bancário para títulos a receber com abatimento"
+            },
+            {
+              "id": "110389",
+              "description": "Ajuste no envio em lote de e-mails de títulos com anexos do GED"
+            },
+            {
+              "id": "111409",
+              "description": "Ajuste na importação de arquivo de orçamento via CSV"
+            },
+            {
+              "id": "111215",
+              "description": "Ajuste na geração do arquivo de borderô eletrônico do Banco Safra"
+            },
+            {
+              "id": "110501",
+              "description": "Ajuste de permissões de usuário em títulos e renegociações"
+            },
+            {
+              "id": "111107",
+              "description": "Ajuste de permissões de usuário no módulo de contas a receber"
+            },
+            {
+              "id": "111308",
+              "description": "Ajuste no valor líquido do relatório Listagem de Títulos a Pagar"
+            },
+            {
+              "id": "111268",
+              "description": "Ajuste no arquivo de remessa Itaú para vencimento acima de 85 dias"
+            },
+            {
+              "id": "111153",
+              "description": "Ajuste no processo de alteração de baixa de títulos"
+            },
+            {
+              "id": "109789",
+              "description": "Ajuste no processamento em lote de Bolecode"
+            },
+            {
+              "id": "111155",
+              "description": "Ajuste na validação de exclusão de baixa com título de crédito"
+            },
+            {
+              "id": "110954",
+              "description": "Ajuste na data de competência no ajuste de baixa de título"
+            },
+            {
+              "id": "110747",
+              "description": "Ajuste na gravação do valor de crédito na baixa de título a pagar"
+            },
+            {
+              "id": "110602",
+              "description": "Ajuste na automação do borderô de folha de pagamento"
+            },
+            {
+              "id": "110944",
+              "description": "Ajuste no valor líquido em Títulos a Pagar"
+            },
+            {
+              "id": "110862",
+              "description": "Ajuste na validação de títulos vencidos no Cheque de Pagamento"
+            },
+            {
+              "id": "110977",
+              "description": "Ajuste na geração do arquivo remessa do Borderô Eletrônico no Banco Safra"
+            },
+            {
+              "id": "109898",
+              "description": "Ajuste no rateio durante a baixa de títulos de previsão a pagar"
+            },
+            {
+              "id": "108485",
+              "description": "Ajuste na contabilização e vínculo de títulos de nota futura"
+            },
+            {
+              "id": "108482",
+              "description": "Ajuste no valor do título de nota futura ao vincular nota fiscal"
+            },
+            {
+              "id": "110762",
+              "description": "Ajuste na exibição da Conta Fornecedor em Títulos a Pagar"
+            },
+            {
+              "id": "107988",
+              "description": "Ajuste no grid de títulos a receber para exibição da coluna Série NF"
+            },
+            {
+              "id": "109677",
+              "description": "Ajuste no rateio e forma de pagamento de faturas"
+            },
+            {
+              "id": "109453",
+              "description": "Ajuste no processamento do arquivo de retorno de borderô"
+            },
+            {
+              "id": "109953",
+              "description": "Ajuste na remessa de borderô para contas de concessionárias"
+            },
+            {
+              "id": "99398",
+              "description": "Ajuste na exclusão de títulos a receber descontados"
+            },
+            {
+              "id": "106185",
+              "description": "Ajuste no relatório de títulos a receber por data de fechamento"
+            },
+            {
+              "id": "110412",
+              "description": "Ajuste na aplicação de juros e multa em títulos de crédito"
+            },
+            {
+              "id": "107406",
+              "description": "Ajuste na emissão de DPS para Sorocaba SP"
+            },
+            {
+              "id": "109252",
+              "description": "Ajuste em ações em lote para exportação de anexos de títulos"
+            },
+            {
+              "id": "107578",
+              "description": "Ajuste na integração automática de cobrança com o Banco do Brasil"
+            },
+            {
+              "id": "110292",
+              "description": "Ajuste no envio de e-mails em lote"
+            },
+            {
+              "id": "109360",
+              "description": "Ajuste na geração de borderô para títulos de folha de pagamento"
+            },
+            {
+              "id": "108715",
+              "description": "Ajuste na baixa de títulos com workflow de aprovação"
+            },
+            {
+              "id": "107289",
+              "description": "Ajuste na impressão de boletos após inclusão de abatimento"
+            },
+            {
+              "id": "109526",
+              "description": "Ajuste na vinculação de responsáveis por centro de custo"
+            },
+            {
+              "id": "109359",
+              "description": "Ajuste na geração de borderô via API Banco do Brasil"
+            },
+            {
+              "id": "110165",
+              "description": "Ajuste na baixa e abatimento de títulos de crédito"
+            },
+            {
+              "id": "110107",
+              "description": "Ajuste no processamento do cancelamento de contratos"
+            },
+            {
+              "id": "110273",
+              "description": "Ajuste na baixa de títulos de crédito a receber com cartão"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scritta",
+      "name": "Scritta",
+      "releases": [
+        {
+          "build": "2.2602.146.0",
+          "executable": "2.2602.130.0",
+          "tasks": [
+            {
+              "id": "112497",
+              "description": "Ajuste no resumo de cálculo do PIS/COFINS"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.141.0",
+          "executable": "2.2602.129.0",
+          "tasks": [
+            {
+              "id": "111773",
+              "description": "Ajuste na importação dos campos de IBS e CBS no XML de BP-e"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.136.0",
+          "executable": "2.2602.128.0",
+          "tasks": [
+            {
+              "id": "112243",
+              "description": "Ajuste no envio do evento R-2055 da Reinf com suspensão de CPP e GILRAT"
+            },
+            {
+              "id": "112285",
+              "description": "Ajuste na exibição do Saldo Final no Balancete D-1101"
+            },
+            {
+              "id": "112289",
+              "description": "Ajuste no Sped Contribuições com Variação Cambial"
+            },
+            {
+              "id": "112234",
+              "description": "Ajuste na importação das retenções de impostos de NFS-e"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.128.0",
+          "executable": "2.2602.124.0",
+          "tasks": [
+            {
+              "id": "112139",
+              "description": "Ajuste de texto no menu de transmissão do DeRE"
+            },
+            {
+              "id": "112208",
+              "description": "Ajuste na exclusão do ICMS-ST da base de PIS e COFINS no CT-e"
+            },
+            {
+              "id": "112219",
+              "description": "Ajuste no cálculo do DIFAL na transferência de ativo imobilizado CFOP 6.552"
+            },
+            {
+              "id": "112224",
+              "description": "Ajuste na validação dos campos de Cotas e Cotistas no DeRE"
+            },
+            {
+              "id": "112226",
+              "description": "Ajuste no campo ISIN na tela de Títulos de Dívidas do DeRE"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.122.0",
+          "executable": "2.2602.119.0",
+          "tasks": [
+            {
+              "id": "111865",
+              "description": "Ajuste na integração do Scritta com APIs SERPRO para envio do PGDAS-D"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.118.0",
+          "executable": "2.2602.116.0",
+          "tasks": [
+            {
+              "id": "112034",
+              "description": "Ajuste na geração do CST no SPED para notas de devolução"
+            },
+            {
+              "id": "111879",
+              "description": "Ajuste no preenchimento do Registro D600 do SPED Contribuições"
+            },
+            {
+              "id": "111650",
+              "description": "Ajuste na replicação de figura tributária em itens do documento fiscal"
+            },
+            {
+              "id": "111888",
+              "description": "Ajuste no agendamento do Sped Reinf em Rotinas Automáticas"
+            },
+            {
+              "id": "111605",
+              "description": "Ajuste na exibição de colunas em Configuração dos Impostos Federais"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.110.0",
+          "executable": "2.2602.107.0",
+          "tasks": [
+            {
+              "id": "111976",
+              "description": "Ajuste na importação de NFS-e entre o Multinotas e o Scritta"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.104.0",
+          "executable": "2.2602.107.0",
+          "tasks": [
+            {
+              "id": "111870",
+              "description": "Ajuste dos CFOPs da NFCOM no Registro de Apuração do ICMS"
+            },
+            {
+              "id": "111840",
+              "description": "Ajuste no Resumo de Cálculo de PIS e COFINS"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.97.0",
+          "executable": "2.2602.102.0",
+          "tasks": [
+            {
+              "id": "111506",
+              "description": "Ajuste no reprocessamento de IPI em notas fiscais no Scritta"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.95.0",
+          "executable": "2.2602.101.0",
+          "tasks": [
+            {
+              "id": "111665",
+              "description": "Ajuste na exibição do ISS retido no Livro Registro de Apuração do ISS"
+            },
+            {
+              "id": "111828",
+              "description": "Ajuste na apuração de créditos do PIS e COFINS no Lucro Real"
+            },
+            {
+              "id": "111826",
+              "description": "Ajuste no cadastro de combustíveis no SPED Fiscal entre Matriz e Filiais"
+            },
+            {
+              "id": "111744",
+              "description": "Ajuste nos valores de apuração do PIS/COFINS para o SPED"
+            },
+            {
+              "id": "111651",
+              "description": "Ajuste na geração do registro E116 na EFD ICMS"
+            },
+            {
+              "id": "111795",
+              "description": "Ajuste no enquadramento do Simples Nacional sobre aquisição de serviços"
+            },
+            {
+              "id": "111806",
+              "description": "Ajuste na origem do título no vínculo e desvínculo de nota"
+            },
+            {
+              "id": "111686",
+              "description": "Ajuste na apuração de PIS e COFINS do SPED Contribuições"
+            },
+            {
+              "id": "111648",
+              "description": "Ajuste na automação do envio do DAS no Simples Nacional"
+            },
+            {
+              "id": "111572",
+              "description": "Ajuste na definição do município de retenção do ISS na importação de NFS-e"
+            },
+            {
+              "id": "111383",
+              "description": "Ajuste na visualização e impressão da guia de ISS"
+            },
+            {
+              "id": "111518",
+              "description": "Ajuste na seleção de locais de estoque na exportação do inventário"
+            },
+            {
+              "id": "111487",
+              "description": "Ajuste na geração do fato de cancelamento de serviços municipais"
+            },
+            {
+              "id": "111411",
+              "description": "Ajuste no tratamento de retenções federais por competência"
+            },
+            {
+              "id": "111511",
+              "description": "Ajuste na tabela de Natureza de Rendimento 20011 da EFD-Reinf"
+            },
+            {
+              "id": "111516",
+              "description": "Ajuste na importação e validação de NFS-e de Teresópolis/RJ"
+            },
+            {
+              "id": "111481",
+              "description": "Ajuste na base de cálculo dos registros M225 e M625 no SPED Contribuições"
+            },
+            {
+              "id": "111508",
+              "description": "Ajuste no arredondamento do demonstrativo do FUNRURAL e Reinf"
+            },
+            {
+              "id": "111491",
+              "description": "Ajuste na seleção de operações e abertura de notas importadas"
+            },
+            {
+              "id": "111405",
+              "description": "Ajuste no preenchimento do ISS Retido em títulos de serviços"
+            },
+            {
+              "id": "111403",
+              "description": "Ajuste na importação de NFS-e de Osasco com retenção de ISS"
+            },
+            {
+              "id": "111389",
+              "description": "Ajuste na validação da chave de NFS-e importada"
+            },
+            {
+              "id": "110894",
+              "description": "Ajuste na importação de XML de cancelamento da NFS-e Nacional"
+            },
+            {
+              "id": "111341",
+              "description": "Ajuste no cálculo de redução de alíquotas do simulador"
+            },
+            {
+              "id": "111219",
+              "description": "Ajuste no abatimento de serviços cancelados na apuração de PIS e COFINS"
+            },
+            {
+              "id": "111278",
+              "description": "Ajuste no filtro de período das NFS-e prestadas no Scritta"
+            },
+            {
+              "id": "111323",
+              "description": "Ajuste na apuração do IRPJ do terceiro trimestre"
+            },
+            {
+              "id": "111326",
+              "description": "Ajuste na retenção de PIS e COFINS na importação de NFS-e de Aracaju/SE"
+            },
+            {
+              "id": "111109",
+              "description": "Ajuste no tratamento de devoluções no resumo de cálculo do PIS/COFINS"
+            },
+            {
+              "id": "111231",
+              "description": "Ajuste na movimentação de estoque em notas de débito"
+            },
+            {
+              "id": "111272",
+              "description": "Ajuste na alteração de CFOP na importação de notas"
+            },
+            {
+              "id": "111266",
+              "description": "Ajuste na manutenção de anexos no lançamento de notas"
+            },
+            {
+              "id": "110764",
+              "description": "Ajuste na listagem de documentos do relatório Compras por fornecedor"
+            },
+            {
+              "id": "111003",
+              "description": "Ajuste no cálculo do inventário"
+            },
+            {
+              "id": "110534",
+              "description": "Ajuste na contabilização do Conhecimento de Transporte"
+            },
+            {
+              "id": "111076",
+              "description": "Ajuste na escrituração do Registro E113 do FOT na EFD ICMS/IPI"
+            },
+            {
+              "id": "110845",
+              "description": "Ajuste na gravação de parcelas no lançamento de receita de locação de imóveis"
+            },
+            {
+              "id": "110824",
+              "description": "Ajuste no cálculo do FOT"
+            },
+            {
+              "id": "110905",
+              "description": "Ajuste na geração do arquivo GIA RS"
+            },
+            {
+              "id": "110823",
+              "description": "Ajuste na separação de eventos da Reinf para SCP"
+            },
+            {
+              "id": "110619",
+              "description": "Ajuste na seleção de conta corrente no rateio de documentos"
+            },
+            {
+              "id": "110843",
+              "description": "Ajuste na configuração de segurado especial no Funrural"
+            },
+            {
+              "id": "110772",
+              "description": "Ajuste no relatório do REINF nos lançamentos de Lucro e Aluguel PF"
+            },
+            {
+              "id": "110750",
+              "description": "Ajuste no cálculo do ISS retido de terceiros de outro município na Guia de ISS"
+            },
+            {
+              "id": "110529",
+              "description": "Ajuste no cálculo do FOT"
+            },
+            {
+              "id": "110730",
+              "description": "Ajuste na base de cálculo do ISS na importação de NFS-e"
+            },
+            {
+              "id": "110120",
+              "description": "Ajuste no relatório de apuração de ICMS na exibição de outros créditos"
+            },
+            {
+              "id": "110503",
+              "description": "Ajuste na aplicação de alíquotas de PIS e COFINS no SPED Contribuições"
+            },
+            {
+              "id": "110519",
+              "description": "Ajuste no cálculo do IRPJ/CSLL no Lucro Presumido (Lei 9.716/98 e LC 224/2025)"
+            },
+            {
+              "id": "107597",
+              "description": "Ajuste no cancelamento por substituição de NFS-e na consulta de situação"
+            },
+            {
+              "id": "107348",
+              "description": "Ajuste no vínculo entre df_itens e lf_itens nos lançamentos fiscais"
+            },
+            {
+              "id": "107943",
+              "description": "Ajuste na exibição da configuração de DIFAL SP em Livros Fiscais"
+            },
+            {
+              "id": "108673",
+              "description": "Ajuste na mensagem orientativa da importação da DIMOB"
+            },
+            {
+              "id": "109465",
+              "description": "Ajuste no cálculo de PIS/COFINS da LC 224/25 por bases de débito"
+            },
+            {
+              "id": "109623",
+              "description": "Ajuste no cálculo da LC 224/25 em devoluções de venda"
+            },
+            {
+              "id": "109808",
+              "description": "Ajuste no campo competência na aba de títulos do documento Scritta"
+            },
+            {
+              "id": "110071",
+              "description": "Ajuste no resumo de cálculo da Receita Bruta do Simples Nacional"
+            },
+            {
+              "id": "109986",
+              "description": "Ajuste no cálculo do DIFAL e FECP na Guia de Recolhimento de ICMS"
+            },
+            {
+              "id": "108873",
+              "description": "Ajuste na exclusão de títulos com nota futura entre Scritta e Finanças SQL"
+            },
+            {
+              "id": "109959",
+              "description": "Ajuste no processamento da Verificação de Documentos emitidos"
+            },
+            {
+              "id": "110103",
+              "description": "Ajuste na exibição do NCM/TIPI no relatório Demonstrativo de PIS e COFINS"
+            },
+            {
+              "id": "109788",
+              "description": "Ajuste na apuração do ICMS com benefício fiscal em importação"
+            },
+            {
+              "id": "107766",
+              "description": "Ajuste no preenchimento de campos na importação de notas de serviço"
+            },
+            {
+              "id": "110235",
+              "description": "Ajuste na geração dos registros C100 e C170 do SPED Fiscal"
+            },
+            {
+              "id": "109971",
+              "description": "Ajuste na geração do Reinf para SCP"
+            },
+            {
+              "id": "110001",
+              "description": "Ajuste na separação de impostos na importação de NFS-e de Senhor do Bonfim/BA"
+            },
+            {
+              "id": "109947",
+              "description": "Ajuste na data do Demonstrativo de Retenção do INSS"
+            },
+            {
+              "id": "109980",
+              "description": "Ajuste na tributação de SENAR e FUNRURAL por CFOP no REINF"
+            },
+            {
+              "id": "109499",
+              "description": "Ajuste na validação do arquivo da DIME - SC"
+            },
+            {
+              "id": "109701",
+              "description": "Ajuste no recálculo de Impostos Federais Retidos na NFSe"
+            },
+            {
+              "id": "109710",
+              "description": "Ajuste no relatório Resumo de Cálculo do IPI"
+            },
+            {
+              "id": "109932",
+              "description": "Ajuste na numeração de NES canceladas no relatório de documentos emitidos"
+            },
+            {
+              "id": "109689",
+              "description": "Ajuste no cálculo do FECOEP com crédito de ICMS (AL)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "persona",
+      "name": "Persona",
+      "releases": [
+        {
+          "build": "2.2602.146.0",
+          "executable": "2.2602.286.0",
+          "tasks": [
+            {
+              "id": "112530",
+              "description": "Ajuste na importação do eConsignado via API"
+            },
+            {
+              "id": "112508",
+              "description": "Ajuste na gravação da GPS do 13º salário"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.141.0",
+          "executable": "2.2602.281.0",
+          "tasks": [
+            {
+              "id": "112451",
+              "description": "Ajuste na exibição do CNPJ no relatório de acompanhamento do 13º Salário"
+            },
+            {
+              "id": "112386",
+              "description": "Ajuste na edição de retificação de eventos rejeitados"
+            },
+            {
+              "id": "112357",
+              "description": "Ajuste na validação de geração do evento S-2230 do eSocial"
+            },
+            {
+              "id": "112434",
+              "description": "Ajuste no arredondamento do cálculo de adiantamento do 13º salário"
+            },
+            {
+              "id": "111702",
+              "description": "Ajuste na contagem de prazo e aplicação da multa do Art 477 na rescisão"
+            },
+            {
+              "id": "112356",
+              "description": "Ajuste no cálculo do aviso prévio indenizado em contrato intermitente"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.136.0",
+          "executable": "2.2602.266.0",
+          "tasks": [
+            {
+              "id": "112235",
+              "description": "Ajuste na configuração de intervalos não tirados na regra de ponto"
+            },
+            {
+              "id": "112337",
+              "description": "Ajuste na exibição dos motivos de rejeição no painel eSocial"
+            },
+            {
+              "id": "112177",
+              "description": "Ajuste na gravação do Processo Trabalhista"
+            },
+            {
+              "id": "110744",
+              "description": "Ajuste na validação de CPF de dependente conforme NT 07/2026 do eSocial"
+            },
+            {
+              "id": "110745",
+              "description": "Ajuste no campo de observação da rubrica S-1010 conforme NT 07/2026"
+            },
+            {
+              "id": "110752",
+              "description": "Ajuste no campo indOptRegEletron do evento S-1000 conforme NT 07/2026"
+            },
+            {
+              "id": "110756",
+              "description": "Ajuste na validação de jornada no evento S-2200 conforme NT 07/2026"
+            },
+            {
+              "id": "110794",
+              "description": "Ajuste na origem do reembolso no evento S-1210 conforme NT 07/2026"
+            },
+            {
+              "id": "111708",
+              "description": "Ajuste na tributação no exterior do evento S-1210 conforme NT 07/2026"
+            },
+            {
+              "id": "112244",
+              "description": "Ajuste na gravação do relatório de Salários Líquidos"
+            },
+            {
+              "id": "112242",
+              "description": "Ajuste no histórico padrão do cadastro de afastamentos"
+            },
+            {
+              "id": "112256",
+              "description": "Ajuste na apuração de IR na transferência de trabalhador"
+            },
+            {
+              "id": "111727",
+              "description": "Ajuste na disponibilização do afastamento por suspensão disciplinar"
+            },
+            {
+              "id": "112237",
+              "description": "Ajuste no controle de férias quanto à prorrogação por licença-paternidade"
+            },
+            {
+              "id": "112241",
+              "description": "Ajuste no controle de férias por afastamento de acompanhamento familiar"
+            },
+            {
+              "id": "112220",
+              "description": "Ajuste na validação do cadastro de rubricas com a natureza eSocial"
+            },
+            {
+              "id": "65734",
+              "description": "Ajuste na exibição de telas em diferentes resoluções de vídeo"
+            },
+            {
+              "id": "61154",
+              "description": "Ajuste de visualização no Resumo de Apurações de Ponto"
+            },
+            {
+              "id": "59964",
+              "description": "Ajuste no alinhamento visual da listagem de Vale Transporte"
+            },
+            {
+              "id": "61202",
+              "description": "Ajuste na emissão do DARF IR de Contribuintes Individuais por departamento"
+            },
+            {
+              "id": "59888",
+              "description": "Ajuste na visualização da listagem de Funções"
+            },
+            {
+              "id": "59883",
+              "description": "Ajuste na validação das configurações de cálculo de contribuintes individuais"
+            },
+            {
+              "id": "59879",
+              "description": "Ajuste na validação das configurações de cálculo de estagiários"
+            },
+            {
+              "id": "112239",
+              "description": "Ajuste no cálculo de saldo no término de contrato de estagiários"
+            },
+            {
+              "id": "112238",
+              "description": "Ajuste de texto na tela de Escala de Folgas de Funcionários"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.128.0",
+          "executable": "2.2602.254.0",
+          "tasks": [
+            {
+              "id": "112162",
+              "description": "Ajuste na aplicação de exceções no cálculo de benefícios"
+            },
+            {
+              "id": "112185",
+              "description": "Ajuste na geração do relatório de cálculo de benefícios por departamento"
+            },
+            {
+              "id": "112172",
+              "description": "Ajuste no fluxo de autenticação do Login Unificado"
+            },
+            {
+              "id": "112106",
+              "description": "Ajuste no tratamento do Salário-Família na Prévia da DCTFWeb"
+            },
+            {
+              "id": "112143",
+              "description": "Ajuste na importação de XMLs do evento S-2220"
+            },
+            {
+              "id": "111942",
+              "description": "Ajuste na visualização da ficha de títulos a pagar"
+            },
+            {
+              "id": "110898",
+              "description": "Ajuste na validação de flags de movimentação em admissões no Persona"
+            },
+            {
+              "id": "81466",
+              "description": "Ajuste na validação de ano no Relatório de Admissões e Demissões"
+            },
+            {
+              "id": "81418",
+              "description": "Ajuste na validação de ano na Relação de Salários de Contribuição do INSS"
+            },
+            {
+              "id": "81417",
+              "description": "Ajuste na validação de ano no Desprocessar Geração Rápida de Cálculos"
+            },
+            {
+              "id": "81415",
+              "description": "Ajuste na validação de ano na Geração Rápida de Cálculos de Funcionários"
+            },
+            {
+              "id": "79623",
+              "description": "Ajuste na tabulação em Gerenciar Pendências de Pagamentos de Férias"
+            },
+            {
+              "id": "79567",
+              "description": "Ajuste na tabulação em Alterar Situação dos Adiantamentos Avulsos"
+            },
+            {
+              "id": "79562",
+              "description": "Ajuste de texto no menu suspenso de Relatórios Customizados"
+            },
+            {
+              "id": "79529",
+              "description": "Ajuste na tabulação em Listagens Contratuais de Contribuintes Individuais"
+            },
+            {
+              "id": "79480",
+              "description": "Ajuste na tabulação em Acumulados e Ficha Financeira"
+            },
+            {
+              "id": "79475",
+              "description": "Ajuste na tabulação da Etiqueta de Ponto dos Estagiários"
+            },
+            {
+              "id": "79472",
+              "description": "Ajuste na tabulação da Listagem Geral de Estagiários"
+            },
+            {
+              "id": "79470",
+              "description": "Ajuste na tabulação do Controle de Férias de Estagiários"
+            },
+            {
+              "id": "79469",
+              "description": "Ajuste na tabulação dos Aniversariantes do Mês de Estagiários"
+            },
+            {
+              "id": "79465",
+              "description": "Ajuste de navegação na tela de Recibo de Pagamentos de Estagiário"
+            },
+            {
+              "id": "79386",
+              "description": "Ajuste na ordem de tabulação da tela de Listagens de Admissão"
+            },
+            {
+              "id": "79305",
+              "description": "Ajuste no alinhamento do botão na tela de Reajuste Salarial - Estagiários"
+            },
+            {
+              "id": "79303",
+              "description": "Ajuste na ordem de tabulação na tela de Desprocessar Mudanças de Horários"
+            },
+            {
+              "id": "79302",
+              "description": "Ajuste na ordem de tabulação na tela de Gerar Mudanças de Horários"
+            },
+            {
+              "id": "79298",
+              "description": "Ajuste na ordem de tabulação na tela de CATs"
+            },
+            {
+              "id": "79294",
+              "description": "Ajuste na ordem de tabulação na tela de Emissão de IR DARF"
+            },
+            {
+              "id": "112128",
+              "description": "Ajuste na padronização do cadastro de rubricas para empresas do grupo"
+            },
+            {
+              "id": "106604",
+              "description": "Ajuste na categoria de rubrica para retenções judiciais"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.122.0",
+          "executable": "2.2602.239.0",
+          "tasks": [
+            {
+              "id": "111777",
+              "description": "Ajuste na padronização de faixas de rubricas por grupo empresarial"
+            },
+            {
+              "id": "90031",
+              "description": "Ajuste nas mensagens de validação na Ficha cadastral do funcionário"
+            },
+            {
+              "id": "89999",
+              "description": "Ajuste nas mensagens de validação da escala de folgas de funcionários"
+            },
+            {
+              "id": "89995",
+              "description": "Ajuste nas mensagens de validação do Relatório de custo rescisório"
+            },
+            {
+              "id": "89994",
+              "description": "Ajuste nas mensagens de validação do Relatório de custo médio mensal"
+            },
+            {
+              "id": "89993",
+              "description": "Ajuste nas mensagens da tela de controle de férias de funcionários"
+            },
+            {
+              "id": "89991",
+              "description": "Ajuste nas mensagens de validação do Controle de experiência"
+            },
+            {
+              "id": "89988",
+              "description": "Ajuste nas mensagens da listagem de condições do ambiente de trabalho"
+            },
+            {
+              "id": "89987",
+              "description": "Ajuste nas mensagens do relatório de funcionários sem direito a férias"
+            },
+            {
+              "id": "89986",
+              "description": "Ajuste nas mensagens da listagem de códigos externos dos funcionários"
+            },
+            {
+              "id": "89982",
+              "description": "Ajuste nas mensagens da listagem de benefícios dos funcionários"
+            },
+            {
+              "id": "89966",
+              "description": "Ajuste nas mensagens da listagem de aniversariantes do mês"
+            },
+            {
+              "id": "89905",
+              "description": "Ajuste nas mensagens do relatório de trabalhadores por projetos"
+            },
+            {
+              "id": "89899",
+              "description": "Ajuste nas mensagens de validação do relatório de pensão alimentícia"
+            },
+            {
+              "id": "89889",
+              "description": "Ajuste nas mensagens da listagem de rendimentos variáveis e horas extras"
+            },
+            {
+              "id": "89186",
+              "description": "Ajuste nas mensagens do Relatório de acompanhamento de IRRF"
+            },
+            {
+              "id": "81504",
+              "description": "Ajuste no campo Ano na Listagem de Escala de Folgas de Funcionários"
+            },
+            {
+              "id": "81474",
+              "description": "Ajuste no campo Ano do Relatório Trabalhadores por Projetos"
+            },
+            {
+              "id": "81469",
+              "description": "Ajuste no campo Ano da Listagem de Outros Recebimentos de Funcionários"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.118.0",
+          "executable": "2.2602.237.0",
+          "tasks": [
+            {
+              "id": "107468",
+              "description": "Ajuste na validação do campo nome no cadastro de obras"
+            },
+            {
+              "id": "106011",
+              "description": "Ajuste de interface na tela de Reajuste Salarial"
+            },
+            {
+              "id": "91801",
+              "description": "Ajuste nas mensagens em Desprocessar reajuste salarial"
+            },
+            {
+              "id": "91788",
+              "description": "Ajuste de mensagens no Desprocessamento de cálculos de contribuintes"
+            },
+            {
+              "id": "91786",
+              "description": "Ajuste nas mensagens no Cálculo de adiantamento de contribuintes"
+            },
+            {
+              "id": "91756",
+              "description": "Ajuste nas mensagens na Listagem de autônomos por tipo de recebimento"
+            },
+            {
+              "id": "91755",
+              "description": "Ajuste nas mensagens na Listagem de autônomos por categoria"
+            },
+            {
+              "id": "91754",
+              "description": "Ajuste nas mensagens na Listagem de autônomos por cargos"
+            },
+            {
+              "id": "91743",
+              "description": "Ajuste nas mensagens na Listagem de autônomos por bairro"
+            },
+            {
+              "id": "90811",
+              "description": "Ajuste nas mensagens na Geração de movimento de contribuintes"
+            },
+            {
+              "id": "90810",
+              "description": "Ajuste nas validações da Geração de movimento de contribuintes"
+            },
+            {
+              "id": "90808",
+              "description": "Ajuste nas mensagens da Listagem de vales transportes por funcionários"
+            },
+            {
+              "id": "90806",
+              "description": "Ajuste nas mensagens no Relatório de gastos com vale-transporte"
+            },
+            {
+              "id": "90805",
+              "description": "Ajuste nas mensagens no Relatório de dispensa de vale-transporte"
+            },
+            {
+              "id": "90804",
+              "description": "Ajuste nas mensagens de validação em Término de contrato dos funcionários"
+            },
+            {
+              "id": "90803",
+              "description": "Ajuste nas mensagens de validação em Solicitação do saldo do FGTS"
+            },
+            {
+              "id": "90802",
+              "description": "Ajuste nas mensagens de validação no Recibo de pensão"
+            },
+            {
+              "id": "90800",
+              "description": "Ajuste nas mensagens de validação na Etiqueta de CTPS"
+            },
+            {
+              "id": "90799",
+              "description": "Ajuste nas mensagens de validação na Etiqueta de ponto"
+            },
+            {
+              "id": "90798",
+              "description": "Ajuste nas mensagens de validação na Listagem de comunicados de suspensão"
+            },
+            {
+              "id": "90796",
+              "description": "Ajuste nas mensagens de validação na Listagem de avisos prévios"
+            },
+            {
+              "id": "90795",
+              "description": "Ajuste nas mensagens de validação no Aviso de férias"
+            },
+            {
+              "id": "90618",
+              "description": "Ajuste nas mensagens em Antecipação de término de contrato de funcionários"
+            },
+            {
+              "id": "90616",
+              "description": "Ajuste nas mensagens de validação na Listagem de advertências"
+            },
+            {
+              "id": "90614",
+              "description": "Ajuste nas mensagens de validação na Listagem de adiantamento de 13º salário"
+            },
+            {
+              "id": "90610",
+              "description": "Ajuste nas mensagens de validação na Listagem de abonos de férias"
+            },
+            {
+              "id": "90609",
+              "description": "Ajuste nas mensagens de validação na Listagem de empréstimo a receber"
+            },
+            {
+              "id": "90586",
+              "description": "Ajuste nas mensagens de validação na Listagem de empréstimo por funcionário"
+            },
+            {
+              "id": "90585",
+              "description": "Ajuste nas mensagens de validação na Listagem de recibo de empréstimo"
+            },
+            {
+              "id": "90584",
+              "description": "Ajuste nas mensagens da listagem de contratos de empréstimo"
+            },
+            {
+              "id": "90583",
+              "description": "Ajuste nas mensagens do Seguro Desemprego"
+            },
+            {
+              "id": "90578",
+              "description": "Ajuste nas mensagens do Quadro de Horários"
+            },
+            {
+              "id": "90043",
+              "description": "Ajuste nas mensagens do Perfil Profissiográfico Previdenciário"
+            },
+            {
+              "id": "90042",
+              "description": "Ajuste nas mensagens da listagem de planos de saúde"
+            },
+            {
+              "id": "90040",
+              "description": "Ajuste nas mensagens da listagem de planos de saúde do funcionário"
+            },
+            {
+              "id": "90037",
+              "description": "Ajuste nas mensagens da listagem de folgas de funcionários"
+            },
+            {
+              "id": "90036",
+              "description": "Ajuste nas mensagens da listagem de movimentos de funcionários"
+            },
+            {
+              "id": "90035",
+              "description": "Ajuste nas mensagens da listagem geral de funcionários"
+            },
+            {
+              "id": "90033",
+              "description": "Ajuste nas mensagens da ficha de salário maternidade"
+            },
+            {
+              "id": "79292",
+              "description": "Ajuste na ordem de tabulação no PCMSO"
+            },
+            {
+              "id": "79289",
+              "description": "Ajuste na ordem de tabulação na exportação de valores líquidos"
+            },
+            {
+              "id": "79286",
+              "description": "Ajuste na ordem de tabulação na exportação de cálculos"
+            },
+            {
+              "id": "79283",
+              "description": "Ajuste na ordem de tabulação na exportação de dados dos trabalhadores"
+            },
+            {
+              "id": "79258",
+              "description": "Ajuste na ordem de tabulação no pedido Sodexo"
+            },
+            {
+              "id": "79256",
+              "description": "Ajuste na ordem de tabulação da tela de Pedidos de VT ALELO"
+            },
+            {
+              "id": "79254",
+              "description": "Ajuste na ordem de tabulação do Relatório de Salários Líquidos Pagos"
+            },
+            {
+              "id": "79252",
+              "description": "Ajuste na ordem de tabulação da tela de Desprocessar Salário Líquido"
+            },
+            {
+              "id": "79250",
+              "description": "Ajuste na ordem de tabulação da tela de Acompanhamento de Benefícios"
+            },
+            {
+              "id": "79245",
+              "description": "Ajuste na ordem de tabulação da tela de Cálculo de Benefícios"
+            },
+            {
+              "id": "79243",
+              "description": "Ajuste na ordem de tabulação na Geração de Benefício de Funcionários"
+            },
+            {
+              "id": "78802",
+              "description": "Ajuste na exibição de ícones ao adicionar favoritos"
+            },
+            {
+              "id": "78623",
+              "description": "Ajuste na ordem de tabulação no cadastro de funcionários"
+            },
+            {
+              "id": "78507",
+              "description": "Ajuste na exibição de mensagens na emissão da SEFIP"
+            },
+            {
+              "id": "78152",
+              "description": "Ajuste na exibição de mensagens no Informe de Rendimentos"
+            },
+            {
+              "id": "77968",
+              "description": "Ajuste no tratamento de mensagens no Recibo de Pagamento"
+            },
+            {
+              "id": "77415",
+              "description": "Ajuste na exibição de ícones ao redimensionar a tela"
+            },
+            {
+              "id": "112029",
+              "description": "Ajuste na validação de parcelas do empréstimo eConsignado"
+            },
+            {
+              "id": "111997",
+              "description": "Ajuste no cálculo do FGTS rescisório com antecipação integral do 13º salário"
+            },
+            {
+              "id": "112027",
+              "description": "Ajuste no cálculo da dedução simplificada do IRRF"
+            },
+            {
+              "id": "111984",
+              "description": "Ajuste na geração do evento S-2240 v. S-1.03.00"
+            },
+            {
+              "id": "58731",
+              "description": "Ajuste na mensagem da integração com Finanças"
+            },
+            {
+              "id": "58717",
+              "description": "Ajuste na validação do cálculo de adiantamento salarial"
+            },
+            {
+              "id": "58592",
+              "description": "Ajuste na validação de notas de tomadores"
+            },
+            {
+              "id": "58412",
+              "description": "Ajuste na validação do aviso de férias"
+            },
+            {
+              "id": "57708",
+              "description": "Ajuste no campo conteúdo em Vales Transportes de Funcionários"
+            },
+            {
+              "id": "76414",
+              "description": "Ajuste na validação do campo telefone no cadastro de Diretores"
+            },
+            {
+              "id": "76419",
+              "description": "Ajuste na validação do campo telefone no cadastro de Estagiários"
+            },
+            {
+              "id": "76420",
+              "description": "Ajuste na validação do campo telefone no cadastro de Autônomos"
+            },
+            {
+              "id": "76422",
+              "description": "Ajuste na validação do campo telefone no cadastro de Cooperados"
+            },
+            {
+              "id": "76446",
+              "description": "Ajuste na navegação por teclado no cadastro de Autônomos"
+            },
+            {
+              "id": "76447",
+              "description": "Ajuste na navegação por teclado no cadastro de Diretores"
+            },
+            {
+              "id": "76448",
+              "description": "Ajuste na navegação por teclado no cadastro de Cooperados"
+            },
+            {
+              "id": "76417",
+              "description": "Ajuste na navegação por teclado no cadastro de Estagiários"
+            },
+            {
+              "id": "75808",
+              "description": "Ajuste na navegação por teclado na aba Outras Informações de Autônomos"
+            },
+            {
+              "id": "76425",
+              "description": "Ajuste na abertura da tela de exportação do CAGED"
+            },
+            {
+              "id": "76451",
+              "description": "Ajuste na abertura da tela de exportação da GRRF"
+            },
+            {
+              "id": "76158",
+              "description": "Ajuste no filtro de contribuintes por tipo"
+            },
+            {
+              "id": "75933",
+              "description": "Ajuste no campo de código em Acumulado / Ficha Financeira"
+            },
+            {
+              "id": "75621",
+              "description": "Ajuste no dimensionamento da tela de fórmula de benefício"
+            },
+            {
+              "id": "75751",
+              "description": "Ajuste de exibição na aba de processados do painel eSocial"
+            },
+            {
+              "id": "76090",
+              "description": "Ajuste no layout da listagem de Condições de Ambiente de Trabalho"
+            },
+            {
+              "id": "76298",
+              "description": "Ajuste na exibição do código na tela de funcionários"
+            },
+            {
+              "id": "76804",
+              "description": "Ajuste na aba de conta pagadora em Estabelecimentos"
+            },
+            {
+              "id": "75237",
+              "description": "Ajuste na opção Organizar Janelas"
+            },
+            {
+              "id": "74399",
+              "description": "Ajuste no fechamento do cadastro de rubricas via teclado"
+            },
+            {
+              "id": "74286",
+              "description": "Ajuste na ordenação de rubricas em movimentações de funcionários"
+            },
+            {
+              "id": "74280",
+              "description": "Ajuste na ordem de navegação por teclado na tela de empresas"
+            },
+            {
+              "id": "74275",
+              "description": "Ajuste na navegação por teclado em Obras do Estabelecimento"
+            },
+            {
+              "id": "73687",
+              "description": "Ajuste no cadastro de diretores em Contribuintes Individuais"
+            },
+            {
+              "id": "65280",
+              "description": "Ajuste no layout da Exportação de Arquivos de Integração SAT"
+            },
+            {
+              "id": "63352",
+              "description": "Ajuste no texto da ficha cadastral do estagiário"
+            },
+            {
+              "id": "63317",
+              "description": "Ajuste na visualização da emissão do DARF IR de Estagiários"
+            },
+            {
+              "id": "63316",
+              "description": "Ajuste na visualização da emissão do DARF IR de Funcionários"
+            },
+            {
+              "id": "63315",
+              "description": "Ajuste na visualização do DARF IR de Contribuintes Individuais"
+            },
+            {
+              "id": "63187",
+              "description": "Ajuste de espaçamento na Listagem de valores acumulados/ficha financeira"
+            },
+            {
+              "id": "63182",
+              "description": "Ajuste de espaçamento dos botões na Listagem Geral de Funcionários"
+            },
+            {
+              "id": "63113",
+              "description": "Ajuste na Antecipação de término de contrato dos funcionários"
+            },
+            {
+              "id": "111979",
+              "description": "Ajuste na inclusão em lote de rubrica de crédito em benefícios"
+            },
+            {
+              "id": "111406",
+              "description": "Ajuste no evento S-2500 do eSocial conforme a NT 07/2026"
+            },
+            {
+              "id": "112008",
+              "description": "Ajuste no recurso Resetar Testes do eSocial em produção restrita"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.113.0",
+          "executable": "2.2602.228.0",
+          "tasks": [
+            {
+              "id": "57550",
+              "description": "Ajuste no cadastro do valor limite nas regras de ponto"
+            },
+            {
+              "id": "57549",
+              "description": "Ajuste na formatação de valores no cadastro de Selic"
+            },
+            {
+              "id": "57336",
+              "description": "Ajuste nas mensagens de alerta nos movimentos de funcionários"
+            },
+            {
+              "id": "56993",
+              "description": "Ajuste na navegação por tabulação da listagem de afastamentos"
+            },
+            {
+              "id": "56023",
+              "description": "Ajuste na mensagem do aviso de férias conforme a MP 1.046/2021"
+            },
+            {
+              "id": "111994",
+              "description": "Ajuste no enfileiramento de eventos de admissão no eSocial"
+            },
+            {
+              "id": "111996",
+              "description": "Ajuste na validação da natureza eSocial em rubricas de 13º salário"
+            },
+            {
+              "id": "111940",
+              "description": "Ajuste na geração do arquivo de salário líquido da Caixa Econômica Federal"
+            },
+            {
+              "id": "57682",
+              "description": "Ajuste na exibição de valores na tela de Taxas"
+            },
+            {
+              "id": "57678",
+              "description": "Ajuste no campo de sequência no cadastro de Bureau"
+            },
+            {
+              "id": "57579",
+              "description": "Ajuste no texto informativo da tela de Selic"
+            },
+            {
+              "id": "57553",
+              "description": "Ajuste visual e textual na tela de Copiar tabelas entre empresas"
+            },
+            {
+              "id": "57551",
+              "description": "Ajuste no texto da tela de Condições de Ambiente de Trabalho"
+            },
+            {
+              "id": "111948",
+              "description": "Ajuste no cálculo de diferenças retroativas do DSR na folha sindical"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.104.0",
+          "executable": "2.2602.222.0",
+          "tasks": [
+            {
+              "id": "111924",
+              "description": "Ajuste na edição e exclusão de funcionários com empresa inativa no eSocial"
+            },
+            {
+              "id": "111914",
+              "description": "Ajuste no cálculo da margem consignável do eConsignado"
+            },
+            {
+              "id": "111913",
+              "description": "Ajuste no evento S-2230 de solicitação de afastamento"
+            },
+            {
+              "id": "111946",
+              "description": "Ajuste na importação de movimentos de funcionários por CPF"
+            },
+            {
+              "id": "111944",
+              "description": "Ajuste na geração de títulos com rateio do salário líquido"
+            },
+            {
+              "id": "111499",
+              "description": "Ajuste na guia de recolhimento do FGTS"
+            },
+            {
+              "id": "111891",
+              "description": "Ajuste no evento S-2299 do eSocial com remuneração sindical"
+            },
+            {
+              "id": "111878",
+              "description": "Ajuste no enfileiramento do evento S-2230 de férias"
+            },
+            {
+              "id": "111897",
+              "description": "Ajuste na emissão do Relatório de Provisões com filtro de empresa"
+            },
+            {
+              "id": "111898",
+              "description": "Ajuste nos processos de versionamento do Persona SQL"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.97.0",
+          "executable": "2.2602.211.0",
+          "tasks": [
+            {
+              "id": "111827",
+              "description": "Ajuste na declaração de recolhimento do INSS para trabalhadores de férias"
+            },
+            {
+              "id": "111814",
+              "description": "Ajuste na emissão do relatório de Admitidos e Demitidos"
+            },
+            {
+              "id": "111860",
+              "description": "Ajuste na importação de funcionários na integração Persona Cliente"
+            },
+            {
+              "id": "111850",
+              "description": "Ajuste na opção de omitir dados do trabalhador na Integração Finanças"
+            },
+            {
+              "id": "111824",
+              "description": "Ajuste no adiantamento do 13º salário em transferência de funcionário"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.95.0",
+          "executable": "2.2602.208.0",
+          "tasks": [
+            {
+              "id": "111801",
+              "description": "Ajuste no abatimento do salário família na prévia da DCTFWeb"
+            },
+            {
+              "id": "111769",
+              "description": "Ajuste da tolerância por saldo do dia no adicional noturno"
+            },
+            {
+              "id": "111662",
+              "description": "Ajuste nas bases de cálculo de férias e folha ao importar o S-1200"
+            },
+            {
+              "id": "111790",
+              "description": "Ajuste na apuração de INSS no relatório de divergências de IRRF"
+            },
+            {
+              "id": "111810",
+              "description": "Ajuste na seleção da data de término no cálculo de férias por período"
+            },
+            {
+              "id": "111746",
+              "description": "Ajuste no relatório de detalhamento de apuração do FGTS"
+            },
+            {
+              "id": "111807",
+              "description": "Ajuste no envio de eventos pendentes ao eSocial"
+            },
+            {
+              "id": "111689",
+              "description": "Ajuste na geração do evento S-2205 conforme NT 07/2026 do eSocial"
+            },
+            {
+              "id": "111761",
+              "description": "Ajuste no cálculo do reajuste sindical parcelado"
+            },
+            {
+              "id": "111707",
+              "description": "Ajuste na apuração das bases de INSS e FGTS sindical"
+            },
+            {
+              "id": "111633",
+              "description": "Ajuste no processamento de faltas de estagiários"
+            },
+            {
+              "id": "111612",
+              "description": "Ajuste no envio de rubricas de base de IR ao eSocial"
+            },
+            {
+              "id": "111672",
+              "description": "Ajuste no cálculo de dias de direito de férias após férias coletivas"
+            },
+            {
+              "id": "110792",
+              "description": "Ajuste nos eventos S-2410 e S-2416 do eSocial conforme NT 07/2026"
+            },
+            {
+              "id": "111677",
+              "description": "Ajuste nos filtros e parâmetros do Gerenciamento da Adesão de Benefícios"
+            },
+            {
+              "id": "111416",
+              "description": "Ajuste na geração do grupo infoDeficiencia no evento S-2205 da NT 07/2026"
+            },
+            {
+              "id": "111236",
+              "description": "Ajuste na exibição de prorrogações no relatório Controle de Férias"
+            },
+            {
+              "id": "111631",
+              "description": "Ajuste na geração e leiaute do evento S-2220 do eSocial"
+            },
+            {
+              "id": "111630",
+              "description": "Ajuste na consideração de exceção de movimento no cálculo rescisório"
+            },
+            {
+              "id": "111548",
+              "description": "Ajuste na definição da semana inicial no recibo de férias"
+            },
+            {
+              "id": "109749",
+              "description": "Ajuste na validação XSD e geração do evento S-1210 do eSocial"
+            },
+            {
+              "id": "111397",
+              "description": "Ajuste na importação de empréstimos eConsignado via API"
+            },
+            {
+              "id": "111545",
+              "description": "Ajuste no preenchimento do campo Ind_ausencia_FGTS no arquivo do FGTS"
+            },
+            {
+              "id": "111542",
+              "description": "Ajuste no controle de permissões de acesso em Perfis de Usuários"
+            },
+            {
+              "id": "111584",
+              "description": "Ajuste no texto de alerta da base de INSS/FGTS no Resumo de Processamento"
+            },
+            {
+              "id": "111571",
+              "description": "Ajuste no texto de orientação de Afastamentos no cálculo de estagiários"
+            },
+            {
+              "id": "111576",
+              "description": "Ajuste no desconto do adiantamento salarial no cálculo de rescisão"
+            },
+            {
+              "id": "111517",
+              "description": "Ajuste na geração do evento S-2299 do eSocial"
+            },
+            {
+              "id": "111430",
+              "description": "Ajuste na apuração de encargos de INSS com base negativa"
+            },
+            {
+              "id": "108205",
+              "description": "Ajuste na validação dos motivos de afastamento da Tabela 18 do eSocial"
+            },
+            {
+              "id": "110755",
+              "description": "Ajuste nos eventos S-2200 e S-2205 conforme a NT 07/2026 do eSocial"
+            },
+            {
+              "id": "110767",
+              "description": "Ajuste no envio do evento S-2230 conforme a NT 07/2026 do eSocial"
+            },
+            {
+              "id": "110769",
+              "description": "Ajuste nos eventos S-2299, S-2399 e S-2420 conforme a NT 07/2026 do eSocial"
+            },
+            {
+              "id": "109073",
+              "description": "Ajuste na distribuição do rateio de Terceiros para SESI/SENAI"
+            },
+            {
+              "id": "111578",
+              "description": "Ajuste na exibição de caracteres acentuados"
+            },
+            {
+              "id": "111549",
+              "description": "Ajuste no cálculo do eConsignado nas férias da folha semanal"
+            },
+            {
+              "id": "111528",
+              "description": "Ajuste no envio do evento S-2210 do eSocial"
+            },
+            {
+              "id": "111450",
+              "description": "Ajuste na geração do arquivo de integração do sistema BASE"
+            },
+            {
+              "id": "111459",
+              "description": "Ajuste na validação para exclusão de funcionário no Persona"
+            },
+            {
+              "id": "111483",
+              "description": "Ajuste na geração de retificação do evento S-2210"
+            },
+            {
+              "id": "111335",
+              "description": "Ajuste na geração do kit de relatórios"
+            },
+            {
+              "id": "111489",
+              "description": "Ajuste na exibição do cargo no relatório de término de contrato"
+            },
+            {
+              "id": "109838",
+              "description": "Ajuste no processamento do evento S-1299 do eSocial"
+            },
+            {
+              "id": "109836",
+              "description": "Ajuste no processamento do evento S-1298 do eSocial"
+            },
+            {
+              "id": "111438",
+              "description": "Ajuste na exibição do GILRAT na prévia da DCTFWeb"
+            },
+            {
+              "id": "111447",
+              "description": "Ajuste na gravação de parâmetros no Kit de Relatórios"
+            },
+            {
+              "id": "111404",
+              "description": "Ajuste na geração do evento S-1202 para férias com pagamento anterior"
+            },
+            {
+              "id": "109772",
+              "description": "Ajuste na estrutura e geração do evento S-1207 RPPS"
+            },
+            {
+              "id": "111377",
+              "description": "Ajuste do salário maternidade na prévia da DCTFWeb"
+            },
+            {
+              "id": "111363",
+              "description": "Ajuste no preenchimento do campo indSimples no evento S-1200"
+            },
+            {
+              "id": "111293",
+              "description": "Ajuste no cálculo da provisão de férias após transferência"
+            },
+            {
+              "id": "109746",
+              "description": "Ajuste na validação e geração do evento S-1202 RPPS"
+            },
+            {
+              "id": "109690",
+              "description": "Ajuste na geração e validação do evento S-1200"
+            },
+            {
+              "id": "111164",
+              "description": "Ajuste no cálculo de férias em dobro com afastamentos registrados"
+            },
+            {
+              "id": "111333",
+              "description": "Ajuste na exibição do adiantamento salarial no Termo de Rescisão (TRCT)"
+            },
+            {
+              "id": "111226",
+              "description": "Ajuste no cálculo de férias no Termo de Rescisão (TRCT)"
+            },
+            {
+              "id": "111318",
+              "description": "Ajuste no envio de rubricas no evento S-1200 do eSocial"
+            },
+            {
+              "id": "111309",
+              "description": "Ajuste na prévia da DCTFWeb referente às contribuições patronais"
+            },
+            {
+              "id": "111327",
+              "description": "Ajuste na seleção de rubricas de cálculo interno nos cálculos da folha"
+            },
+            {
+              "id": "111282",
+              "description": "Ajuste na consolidação por CPF no Informe de Rendimentos do eSocial"
+            },
+            {
+              "id": "109774",
+              "description": "Ajuste na geração e validação do evento S-1260 do eSocial"
+            },
+            {
+              "id": "111281",
+              "description": "Ajuste na estrutura de geração do XML do evento S-2500 do eSocial"
+            },
+            {
+              "id": "111265",
+              "description": "Ajuste na prévia da DCTFWeb para 13º salário de trabalhadores intermitentes"
+            },
+            {
+              "id": "106081",
+              "description": "Ajuste no Informe de Rendimentos com base no evento de retorno S-5501"
+            },
+            {
+              "id": "111275",
+              "description": "Ajuste na geração do grupo infoSubstPatr no evento S-1280 do eSocial"
+            },
+            {
+              "id": "111188",
+              "description": "Ajuste na exclusão de parcelas do eConsignado"
+            },
+            {
+              "id": "111189",
+              "description": "Ajuste no gerenciamento de recursos na exclusão de parcelas do eConsignado"
+            },
+            {
+              "id": "111242",
+              "description": "Ajuste no campo lastupdate na integração com o Meu RH"
+            },
+            {
+              "id": "111238",
+              "description": "Ajuste na validação de início de férias em feriados"
+            },
+            {
+              "id": "111201",
+              "description": "Ajuste nas opções de geração do Pedido de Vale Transporte SindCard"
+            },
+            {
+              "id": "111247",
+              "description": "Ajuste na seleção de departamento na importação de funcionários"
+            },
+            {
+              "id": "110980",
+              "description": "Ajuste na exportação de arquivos de Vale Transporte em Benefícios"
+            },
+            {
+              "id": "111159",
+              "description": "Ajuste na exportação de Vale Transporte no leiaute Alelo"
+            },
+            {
+              "id": "111184",
+              "description": "Ajuste na geração do evento S-2206 do eSocial"
+            },
+            {
+              "id": "111222",
+              "description": "Ajuste na transferência de colaboradores com eConsignado"
+            },
+            {
+              "id": "111025",
+              "description": "Ajuste no estorno proporcional de benefícios por competência na rescisão"
+            },
+            {
+              "id": "111204",
+              "description": "Ajuste na apuração de valores entre DCTFWeb e Relatório de GPS"
+            },
+            {
+              "id": "111089",
+              "description": "Ajuste no cálculo de Aviso Indenizado para rescisão com dispensa tipo 07"
+            },
+            {
+              "id": "105922",
+              "description": "Ajuste no bloqueio de período para cálculo e emissão de guias"
+            },
+            {
+              "id": "110775",
+              "description": "Ajuste no controle de acesso aos relatórios por perfil de usuário"
+            },
+            {
+              "id": "110851",
+              "description": "Ajuste na identificação do certificado digital salvo no banco de dados"
+            },
+            {
+              "id": "111182",
+              "description": "Ajuste na exclusão de parcelas de empréstimos eConsignado"
+            },
+            {
+              "id": "111135",
+              "description": "Ajuste no cálculo de parcelas de empréstimo eConsignado na folha"
+            },
+            {
+              "id": "111069",
+              "description": "Ajuste no cálculo do reajuste salarial com pagamento parcelado"
+            },
+            {
+              "id": "110662",
+              "description": "Ajuste na descrição do título para a integração financeira"
+            },
+            {
+              "id": "111118",
+              "description": "Ajuste no desprocessamento da compensação de ponto"
+            },
+            {
+              "id": "111114",
+              "description": "Ajuste no cálculo de benefícios para funcionários em férias"
+            },
+            {
+              "id": "111092",
+              "description": "Ajuste no cálculo do abono pecuniário na folha sindical"
+            },
+            {
+              "id": "111073",
+              "description": "Ajuste nos totais do relatório de provisões de 13º salário e férias"
+            },
+            {
+              "id": "111047",
+              "description": "Ajuste nas configurações de horários alternativos em Regras de Ponto"
+            },
+            {
+              "id": "111082",
+              "description": "Ajuste no desconto de adiantamento salarial na rescisão e folha mensal"
+            },
+            {
+              "id": "111019",
+              "description": "Ajuste no estorno de benefícios por período no cálculo de rescisão"
+            },
+            {
+              "id": "111004",
+              "description": "Ajuste no histórico de cálculo de benefícios ao alterar a apuração"
+            },
+            {
+              "id": "110950",
+              "description": "Ajuste na provisão de férias ao alterar funcionário intermitente"
+            },
+            {
+              "id": "110914",
+              "description": "Ajuste no filtro de estagiários sem cálculo na folha de pagamento"
+            },
+            {
+              "id": "110863",
+              "description": "Ajuste no cálculo de adiantamento salarial para funcionários afastados"
+            },
+            {
+              "id": "111012",
+              "description": "Ajuste no cálculo de pensão alimentação após processamento sindical"
+            },
+            {
+              "id": "110639",
+              "description": "Ajuste na apuração do DSR no cálculo de rescisão"
+            },
+            {
+              "id": "111016",
+              "description": "Ajuste no processamento de recusa de movimentações"
+            },
+            {
+              "id": "110646",
+              "description": "Ajuste no relatório de Análise de Divergência de IR"
+            },
+            {
+              "id": "110971",
+              "description": "Ajuste na importação da DCTFWeb via Integra Contador"
+            },
+            {
+              "id": "110975",
+              "description": "Ajuste na exibição da opção de importação da DCTFWeb via Integra Contador"
+            },
+            {
+              "id": "110885",
+              "description": "Ajuste na exibição do cargo no relatório Antecipação de Término de Contrato"
+            },
+            {
+              "id": "110892",
+              "description": "Ajuste na geração do evento S-1200 no desligamento por dispensa tipo 17"
+            },
+            {
+              "id": "102751",
+              "description": "Ajuste no Importador Ponto Web"
+            },
+            {
+              "id": "110895",
+              "description": "Ajuste no relatório de Folha de Pagamento de Estagiários"
+            },
+            {
+              "id": "110861",
+              "description": "Ajuste no cadastro de bases de cálculo do Processo Trabalhista"
+            },
+            {
+              "id": "109801",
+              "description": "Ajuste na configuração de abatimento de afastamento para estagiários"
+            },
+            {
+              "id": "110847",
+              "description": "Ajuste nos valores do código 1646-01 na prévia da DCTFWeb"
+            },
+            {
+              "id": "110732",
+              "description": "Ajuste na mensagem de importação do layout .p7s da DCTFWeb"
+            },
+            {
+              "id": "110836",
+              "description": "Ajuste no filtro de empresas na importação da DCTFWeb via Integra Contador"
+            },
+            {
+              "id": "110729",
+              "description": "Ajuste para exibição e exportação do XML da DCTFWeb no Integra Contador"
+            },
+            {
+              "id": "110816",
+              "description": "Ajuste no cálculo do salário maternidade 13º na DCTFWeb e Resumo GPS"
+            },
+            {
+              "id": "110510",
+              "description": "Ajuste na exibição da remuneração disponível no acompanhamento da rescisão"
+            },
+            {
+              "id": "110883",
+              "description": "Ajuste no desconto de faltas na folha de pagamento conforme ocorrência"
+            },
+            {
+              "id": "110627",
+              "description": "Ajuste na mensagem de limite de eventos pendentes no painel eSocial"
+            },
+            {
+              "id": "110810",
+              "description": "Ajuste no retorno da API do Integra Contador na busca da DCTFWeb"
+            },
+            {
+              "id": "110808",
+              "description": "Ajuste na importação da DCTFWeb por funcionário"
+            },
+            {
+              "id": "110822",
+              "description": "Ajuste na importação de períodos aquisitivos e avisos de férias"
+            },
+            {
+              "id": "110571",
+              "description": "Ajuste na transmissão da DCTFWeb via Integra Contador"
+            },
+            {
+              "id": "92862",
+              "description": "Ajuste no Controle de Férias para a categoria Aprendiz"
+            },
+            {
+              "id": "110784",
+              "description": "Ajuste na importação de arquivos de Recomposição de FGTS"
+            },
+            {
+              "id": "110716",
+              "description": "Ajuste no relatório Resumo de Impostos quanto ao histórico de setor"
+            },
+            {
+              "id": "110576",
+              "description": "Ajuste na atualização de dados no painel do eSocial"
+            },
+            {
+              "id": "110697",
+              "description": "Ajuste no controle de idade limite de dependentes para IRRF"
+            },
+            {
+              "id": "110770",
+              "description": "Ajuste nos valores de INSS na Prévia da DCTFWeb para a categoria 302"
+            },
+            {
+              "id": "110663",
+              "description": "Ajuste na reimpressão de rescisão com contratos eConsignado"
+            },
+            {
+              "id": "110655",
+              "description": "Ajuste no período concessivo de férias para acidente de trabalho"
+            },
+            {
+              "id": "110594",
+              "description": "Ajuste na geração do evento S-2306 após alteração salarial de diretores"
+            },
+            {
+              "id": "110642",
+              "description": "Ajuste na exibição do detalhamento do movimento com salário maternidade"
+            },
+            {
+              "id": "110592",
+              "description": "Ajuste na importação de marcações via arquivo AFD"
+            },
+            {
+              "id": "110735",
+              "description": "Ajuste na exibição de mensagens no módulo de Notas"
+            },
+            {
+              "id": "110645",
+              "description": "Ajuste no cálculo de término do contrato de experiência com afastamento"
+            },
+            {
+              "id": "110644",
+              "description": "Ajuste na validação de campos do evento S-2190 do eSocial"
+            },
+            {
+              "id": "110552",
+              "description": "Ajuste nas incidências de rubricas para o eConsignado"
+            },
+            {
+              "id": "110597",
+              "description": "Ajuste no cálculo de desconto de Vale-Transporte"
+            },
+            {
+              "id": "110617",
+              "description": "Ajuste na busca de solicitações do MeuRH"
+            },
+            {
+              "id": "110454",
+              "description": "Ajuste no desprocessamento da folha de pagamento"
+            },
+            {
+              "id": "110641",
+              "description": "Ajuste no cálculo de pensão alimentícia para contribuinte"
+            },
+            {
+              "id": "110543",
+              "description": "Ajuste na configuração do período de apuração do DSR"
+            },
+            {
+              "id": "109659",
+              "description": "Ajuste para execução de movimentações no personacli"
+            },
+            {
+              "id": "110541",
+              "description": "Ajuste na movimentação de rubricas de faltas na TRCT"
+            },
+            {
+              "id": "110504",
+              "description": "Ajuste na Análise de Divergências de IR para autônomo"
+            },
+            {
+              "id": "110457",
+              "description": "Ajuste na listagem de funcionários no resumo de apurações"
+            },
+            {
+              "id": "110477",
+              "description": "Ajuste no relatório de Análise de Divergência de IR"
+            },
+            {
+              "id": "110565",
+              "description": "Ajuste no enfileiramento do evento S-2501 do eSocial"
+            },
+            {
+              "id": "88908",
+              "description": "Ajuste de alerta para cálculos com descontos superiores aos rendimentos"
+            },
+            {
+              "id": "110096",
+              "description": "Ajuste no cadastro da Estrutura Organizacional"
+            },
+            {
+              "id": "110475",
+              "description": "Ajuste na sincronização de recibos de pagamento nos módulos web"
+            },
+            {
+              "id": "110446",
+              "description": "Ajuste no relatório de Análise de Divergência de IR"
+            },
+            {
+              "id": "110490",
+              "description": "Ajuste no cálculo da base de INSS para Folha Sindical"
+            },
+            {
+              "id": "110559",
+              "description": "Ajuste no menu de Cadastro de Notas de Tomadores e Prestadores"
+            },
+            {
+              "id": "110535",
+              "description": "Ajuste na importação da DCTFWeb"
+            },
+            {
+              "id": "110508",
+              "description": "Ajuste na exibição de caracteres no desprocessamento de cálculos"
+            },
+            {
+              "id": "109968",
+              "description": "Ajuste no processo de admissão de funcionários"
+            },
+            {
+              "id": "110325",
+              "description": "Ajuste na validação de admissões e retorno de mensagens no personacli"
+            },
+            {
+              "id": "110134",
+              "description": "Ajuste no cálculo de pensão na folha de pagamento"
+            },
+            {
+              "id": "110396",
+              "description": "Ajuste na apuração por lotação no cálculo de pagamentos"
+            },
+            {
+              "id": "109676",
+              "description": "Ajuste no cálculo de reajustes sindicais"
+            },
+            {
+              "id": "109992",
+              "description": "Ajuste no cálculo do 13º Salário em reintegrações"
+            },
+            {
+              "id": "110429",
+              "description": "Ajuste na exibição do resumo da Folha de Pagamento"
+            },
+            {
+              "id": "94424",
+              "description": "Ajuste no cálculo da base de INSS na Folha Corretiva"
+            },
+            {
+              "id": "110441",
+              "description": "Ajuste no cadastro e validação de afastamentos"
+            },
+            {
+              "id": "110424",
+              "description": "Ajuste na emissão da Listagem de Condições de Ambiente de Trabalho"
+            },
+            {
+              "id": "110169",
+              "description": "Ajuste na transmissão da DCTFWeb via Integra Contador"
+            },
+            {
+              "id": "110312",
+              "description": "Ajuste para exibição do botão de dúvidas na DCTFWeb via Integra Contador"
+            },
+            {
+              "id": "110118",
+              "description": "Ajuste na Fórmula de Rubrica com inclusão de botão Dúvidas"
+            },
+            {
+              "id": "110310",
+              "description": "Ajuste na importação de arquivo XML na Guia DCTFWeb"
+            },
+            {
+              "id": "110140",
+              "description": "Ajuste na rotina de reset de testes do eSocial"
+            },
+            {
+              "id": "110382",
+              "description": "Ajuste na exigência de condição de ambiente nos cadastros"
+            },
+            {
+              "id": "110243",
+              "description": "Ajuste no cálculo da base de FGTS Indenizado em múltiplas lotações"
+            },
+            {
+              "id": "75977",
+              "description": "Ajuste na ordenação do foco por tab no cadastro de estagiário"
+            },
+            {
+              "id": "110347",
+              "description": "Ajuste no cálculo de reajuste sindical parcelado e base do INSS"
+            },
+            {
+              "id": "110374",
+              "description": "Ajuste no cálculo de salário proporcional na reintegração de funcionário"
+            },
+            {
+              "id": "110328",
+              "description": "Ajuste na apuração de datas no Relatório de Benefício por Incapacidade"
+            },
+            {
+              "id": "107115",
+              "description": "Ajuste no envio do evento S-1200 com diferenças de férias e cálculo sindical"
+            },
+            {
+              "id": "109706",
+              "description": "Ajuste no botão Aceitar Pendências no Dashboard de Pendências"
+            },
+            {
+              "id": "110186",
+              "description": "Ajuste na geração de títulos da Gestão de Benefícios"
+            },
+            {
+              "id": "110245",
+              "description": "Ajuste na integração do Recolhimento de INSS com o MeuRH"
+            },
+            {
+              "id": "109915",
+              "description": "Ajuste na geração do desconto de RPPS no Informe de Rendimentos"
+            },
+            {
+              "id": "110309",
+              "description": "Ajuste no cadastro de RG com dígito final X na Ficha Cadastral"
+            },
+            {
+              "id": "108173",
+              "description": "Ajuste na visualização de Nota de Serviços gerada pelo Persona"
+            },
+            {
+              "id": "110299",
+              "description": "Ajuste na geração do arquivo bancário do Santander"
+            },
+            {
+              "id": "110333",
+              "description": "Ajuste para inclusão do campo de e-mail no cadastro de usuários"
+            },
+            {
+              "id": "109908",
+              "description": "Ajuste no Fechamento de Folha com geração do evento S-3000"
+            },
+            {
+              "id": "110133",
+              "description": "Ajuste nas alterações cadastrais em massa do evento S-2206 no eSocial"
+            },
+            {
+              "id": "110146",
+              "description": "Ajuste na exibição do recibo de pagamento de contribuintes individuais"
+            },
+            {
+              "id": "110280",
+              "description": "Ajuste nas opções de cálculo das médias no reajuste sindical"
+            },
+            {
+              "id": "109590",
+              "description": "Ajuste na estrutura e validação do evento S-2205"
+            },
+            {
+              "id": "110284",
+              "description": "Ajuste no painel de solicitação de admissão preliminar"
+            },
+            {
+              "id": "110060",
+              "description": "Ajuste no relatório da folha consolidada com opção somente totais"
+            },
+            {
+              "id": "110301",
+              "description": "Ajuste no modo silencioso do cálculo de rescisão via CLI"
+            },
+            {
+              "id": "110258",
+              "description": "Ajuste no cálculo do salário família para dependentes"
+            },
+            {
+              "id": "110073",
+              "description": "Ajuste no filtro por situação no relatório da folha de pagamento"
+            },
+            {
+              "id": "110016",
+              "description": "Ajuste no cálculo de férias para trabalhadores da categoria 101"
+            },
+            {
+              "id": "110082",
+              "description": "Ajuste na integração de recibos de férias em lote para o Meu RH"
+            },
+            {
+              "id": "109961",
+              "description": "Ajuste na geração automática do evento S-2206 na alteração contratual"
+            },
+            {
+              "id": "110272",
+              "description": "Ajuste no cálculo de dissídio e consideração de rubricas de diferença"
+            },
+            {
+              "id": "109973",
+              "description": "Ajuste na seleção de funcionários no pagamento do ponto"
+            },
+            {
+              "id": "110004",
+              "description": "Ajuste no cálculo proporcional de quinquênio na folha de pagamento"
+            },
+            {
+              "id": "109588",
+              "description": "Ajuste de validação e adequação XSD no evento S-2200"
+            },
+            {
+              "id": "110021",
+              "description": "Ajuste nos textos e rótulos de transferência de trabalhadores"
+            },
+            {
+              "id": "110142",
+              "description": "Ajuste no cálculo da base de INSS na folha sindical semanal"
+            },
+            {
+              "id": "109924",
+              "description": "Ajuste no relatório de análise de divergência em lote com empresas inativas"
+            },
+            {
+              "id": "110161",
+              "description": "Ajuste nos arquivos de estrutura e componentes internos do sistema"
+            },
+            {
+              "id": "110129",
+              "description": "Ajuste no recibo de pagamento do eConsignado Diretor"
+            },
+            {
+              "id": "110081",
+              "description": "Ajuste na sincronização de admissões no MeuRH"
+            },
+            {
+              "id": "109965",
+              "description": "Ajuste no cadastro de Outros Recebimentos para mesma fonte pagadora"
+            },
+            {
+              "id": "109814",
+              "description": "Ajuste no cálculo do saldo na Provisão de Férias"
+            },
+            {
+              "id": "109919",
+              "description": "Ajuste na dedução de dependente de IR em folhas do mesmo regime de caixa"
+            },
+            {
+              "id": "109987",
+              "description": "Ajuste no cálculo de pró-labore com empréstimo eConsignado"
+            },
+            {
+              "id": "109584",
+              "description": "Ajuste no evento S-1070 do eSocial"
+            },
+            {
+              "id": "109620",
+              "description": "Ajuste na geração do evento S-2210 do eSocial"
+            },
+            {
+              "id": "109656",
+              "description": "Ajuste no relatório de Análise de Divergência de Imposto de Renda"
+            },
+            {
+              "id": "109550",
+              "description": "Ajuste no evento S-2200 do eSocial"
+            },
+            {
+              "id": "109546",
+              "description": "Ajuste na estrutura do evento S-1020 do eSocial"
+            },
+            {
+              "id": "109782",
+              "description": "Ajuste na exibição do indicador de eventos no painel eSocial"
+            },
+            {
+              "id": "109483",
+              "description": "Ajuste na geração do evento S-1005 do eSocial"
+            },
+            {
+              "id": "109480",
+              "description": "Ajuste na geração do evento S-1000 do eSocial"
+            },
+            {
+              "id": "109978",
+              "description": "Ajuste na gravação da opção 1º Emprego no cadastro de funcionários"
+            },
+            {
+              "id": "109943",
+              "description": "Ajuste na emissão do TRCT para termos sindicais"
+            },
+            {
+              "id": "109966",
+              "description": "Ajuste nos textos da transferência de funcionários"
+            },
+            {
+              "id": "109926",
+              "description": "Ajuste no destinatário de e-mail no envio de relatórios"
+            },
+            {
+              "id": "109906",
+              "description": "Ajuste no cálculo do IRRF com rubrica de pensão alimentícia"
+            },
+            {
+              "id": "109777",
+              "description": "Ajuste na geração de benefícios para funcionários em aviso prévio"
+            },
+            {
+              "id": "109670",
+              "description": "Ajuste no cálculo de rescisão com devolução de provisão do eConsignado"
+            },
+            {
+              "id": "109586",
+              "description": "Ajuste na validação e estrutura XSD do evento S-2190 do eSocial"
+            },
+            {
+              "id": "109918",
+              "description": "Ajuste no layout do arquivo Ticket Car"
+            },
+            {
+              "id": "109538",
+              "description": "Ajuste na gravação do número do processo no evento S-2555 do eSocial"
+            },
+            {
+              "id": "109520",
+              "description": "Ajuste no cálculo da folha sindical em reajustes parcelados"
+            },
+            {
+              "id": "109577",
+              "description": "Ajuste no relatório de Análise de Divergência de Imposto de Renda"
+            },
+            {
+              "id": "109754",
+              "description": "Ajuste no processamento de admissões originadas do Meu RH"
+            },
+            {
+              "id": "109327",
+              "description": "Ajuste na apuração do relatório Prévia da DCTFWeb"
+            },
+            {
+              "id": "109555",
+              "description": "Ajuste na reimpressão da rescisão"
+            },
+            {
+              "id": "109694",
+              "description": "Ajuste na emissão do recibo de pagamento de estagiários"
+            },
+            {
+              "id": "109669",
+              "description": "Ajuste na dedução do IRRF simplificado no regime de caixa"
+            },
+            {
+              "id": "56848",
+              "description": "Ajuste na mensagem de confirmação ao excluir CBO"
+            },
+            {
+              "id": "58410",
+              "description": "Ajuste na validação de data na listagem de Faixas"
+            },
+            {
+              "id": "58421",
+              "description": "Ajuste na validação do período em Contratos de Empréstimos"
+            },
+            {
+              "id": "109321",
+              "description": "Ajuste na consulta de empréstimos do eConsignado via Web Service"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "estoque",
+      "name": "Estoque",
+      "releases": [
+        {
+          "build": "2.2602.146.0",
+          "executable": "2.2602.69.0",
+          "tasks": [
+            {
+              "id": "110603",
+              "description": "Ajuste na associação de múltiplos produtos na importação de NF-e"
+            },
+            {
+              "id": "112458",
+              "description": "Ajuste no retorno de alíquotas na Calculadora de IBS/CBS"
+            },
+            {
+              "id": "112442",
+              "description": "Ajuste na aplicação de configurações de Nota de Débito/Crédito"
+            },
+            {
+              "id": "112318",
+              "description": "Ajuste nos valores do Relatório Saída por Produto Analítico"
+            },
+            {
+              "id": "112544",
+              "description": "Ajuste no cadastro e edição de Fornecedores"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.141.0",
+          "executable": "2.2602.67.0",
+          "tasks": [
+            {
+              "id": "112437",
+              "description": "Ajuste na validação de IE do local de retirada no Service Document"
+            },
+            {
+              "id": "112333",
+              "description": "Ajuste no tratamento de ST por CFOP em notas fiscais"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.136.0",
+          "executable": "2.2602.62.0",
+          "tasks": [
+            {
+              "id": "112345",
+              "description": "Ajuste na importação de frações por CSV na RA de entrada"
+            },
+            {
+              "id": "112210",
+              "description": "Ajuste no campo Informações Adicionais ao Fisco da NFe"
+            },
+            {
+              "id": "112211",
+              "description": "Ajuste no download de notas monitoradas no Estoque"
+            },
+            {
+              "id": "112182",
+              "description": "Ajuste na exportação de notas fiscais"
+            },
+            {
+              "id": "112170",
+              "description": "Ajuste na transferência de frações em lote no estoque"
+            },
+            {
+              "id": "112092",
+              "description": "Ajuste na base de cálculo de produtos em notas fiscais"
+            },
+            {
+              "id": "112069",
+              "description": "Ajuste na visualização do relatório de produtos"
+            },
+            {
+              "id": "111498",
+              "description": "Ajuste na base do ICMS em notas de importação por DUIMP"
+            },
+            {
+              "id": "111821",
+              "description": "Ajuste no processamento de XML de devolução de compra"
+            },
+            {
+              "id": "111444",
+              "description": "Ajuste na validação de clientes com títulos em atraso"
+            },
+            {
+              "id": "109428",
+              "description": "Ajuste no inventário para obrigações fiscais e SPED"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.128.0",
+          "executable": "2.2602.59.0",
+          "tasks": [
+            {
+              "id": "110984",
+              "description": "Ajuste na confirmação de cancelamento de eventos da Reforma Tributária"
+            },
+            {
+              "id": "112134",
+              "description": "Ajuste no cálculo e preenchimento de ICMS ST e FCP ST no ServiceDocument"
+            },
+            {
+              "id": "111883",
+              "description": "Ajuste na posição dos itens ao incluir documento em nota de devolução"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.122.0",
+          "executable": "2.2602.56.0",
+          "tasks": [
+            {
+              "id": "112080",
+              "description": "Ajuste na inclusão de itens em NF-e no Estoque SQL"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.118.0",
+          "executable": "2.2602.55.0",
+          "tasks": [
+            {
+              "id": "111825",
+              "description": "Ajuste na importação de XML de CT-e no Multinotas"
+            },
+            {
+              "id": "112026",
+              "description": "Ajuste nos campos de IE de entrega e retirada na devolução de venda"
+            },
+            {
+              "id": "111621",
+              "description": "Ajuste nos dados de participantes na triangulação de notas fiscais"
+            },
+            {
+              "id": "111739",
+              "description": "Ajuste na emissão de notas fiscais vinculadas a pedidos"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.113.0",
+          "executable": "2.2602.53.0",
+          "tasks": [
+            {
+              "id": "111625",
+              "description": "Ajuste no salvamento de pedidos de venda com obrigatoriedade de lote"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.110.0",
+          "executable": "2.2602.52.0",
+          "tasks": [
+            {
+              "id": "111882",
+              "description": "Ajuste na exibição do logotipo do estabelecimento no DANFE"
+            },
+            {
+              "id": "107013",
+              "description": "Ajuste na tag infAdFisco da NF-e conforme Ajuste SINIEF 49/25"
+            },
+            {
+              "id": "111484",
+              "description": "Ajuste na seleção de produtos do relatório Saldo Disponível"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.95.0",
+          "executable": "2.2602.50.0",
+          "tasks": [
+            {
+              "id": "111802",
+              "description": "Ajuste na geração em lote de documentos fiscais"
+            },
+            {
+              "id": "111812",
+              "description": "Ajuste no download de notas fiscais via Multinotas no Estoque SQL"
+            },
+            {
+              "id": "111775",
+              "description": "Ajuste na inclusão do CEST do produto na emissão de NF-e via layout SAP"
+            },
+            {
+              "id": "111747",
+              "description": "Ajuste no XML da NF-e para IE no endereço de entrega"
+            },
+            {
+              "id": "111613",
+              "description": "Ajuste no carregamento e exibição de logotipo em estabelecimentos"
+            },
+            {
+              "id": "111675",
+              "description": "Ajuste no vínculo de vendedores ao cadastrar orçamentos"
+            },
+            {
+              "id": "111638",
+              "description": "Ajuste na apresentação de pedidos em Notas Fiscais"
+            },
+            {
+              "id": "110128",
+              "description": "Ajuste na emissão de NF-e conforme Ajuste SINIEF nº 49/25"
+            },
+            {
+              "id": "109843",
+              "description": "Ajuste no cadastro de operações de Nota de Crédito e Débito na NF-e"
+            },
+            {
+              "id": "110470",
+              "description": "Ajuste na permissão de consulta de pedidos"
+            },
+            {
+              "id": "111526",
+              "description": "Ajuste na NF-e de devolução e remessa para industrialização"
+            },
+            {
+              "id": "111026",
+              "description": "Ajuste no preenchimento da data de entrega em orçamentos"
+            },
+            {
+              "id": "111435",
+              "description": "Ajuste no painel de desconto geral em orçamentos"
+            },
+            {
+              "id": "111251",
+              "description": "Ajuste na configuração de operações e CFOPs na devolução de vendas"
+            },
+            {
+              "id": "111464",
+              "description": "Ajuste na exibição e filtragem da listagem de orçamentos"
+            },
+            {
+              "id": "111563",
+              "description": "Ajuste no arredondamento de valores em orçamentos e pedidos"
+            },
+            {
+              "id": "110901",
+              "description": "Ajuste no relatório de comissão do estoque"
+            },
+            {
+              "id": "111244",
+              "description": "Ajuste na exclusão de perfis de usuário"
+            },
+            {
+              "id": "111200",
+              "description": "Ajuste no campo Número Drawback nos itens da DUIMP"
+            },
+            {
+              "id": "111243",
+              "description": "Ajuste no processamento de NF-e de transferência e entrada"
+            },
+            {
+              "id": "111177",
+              "description": "Ajuste no cálculo do valor total em orçamentos"
+            },
+            {
+              "id": "111173",
+              "description": "Ajuste na classificação financeira no processamento de NF-e"
+            },
+            {
+              "id": "109681",
+              "description": "Ajuste na exibição dos campos IBS e CBS na conferência de entrada"
+            },
+            {
+              "id": "109952",
+              "description": "Ajuste na parametrização de cClassTrib em Notas de Débito e Crédito"
+            },
+            {
+              "id": "104484",
+              "description": "Ajuste na visualização do grid de CFOP na Classificação Tributária"
+            },
+            {
+              "id": "111320",
+              "description": "Ajuste no processo de conferência e importação de notas via XML"
+            },
+            {
+              "id": "107841",
+              "description": "Ajuste para adequação à NT 2025.002 v1.50 RTC"
+            },
+            {
+              "id": "110056",
+              "description": "Ajuste na emissão de NF-e conforme o Ajuste SINIEF nº 49/25"
+            },
+            {
+              "id": "111208",
+              "description": "Ajuste no preenchimento da tag DFeReferenciado em NF-e de devolução"
+            },
+            {
+              "id": "108034",
+              "description": "Ajuste na margem de variação para liquidação de pedidos de compra"
+            },
+            {
+              "id": "109702",
+              "description": "Ajuste no cálculo de ICMS com diferimento na NF-e"
+            },
+            {
+              "id": "110707",
+              "description": "Ajuste na manutenção do vendedor secundário na alteração de orçamentos"
+            },
+            {
+              "id": "110680",
+              "description": "Ajuste para inclusão da Inscrição Estadual no local de estoque e NF-e"
+            },
+            {
+              "id": "111050",
+              "description": "Ajuste no controle de peso durante a movimentação de estoque"
+            },
+            {
+              "id": "111052",
+              "description": "Ajuste na consulta de RPS no cadastro de clientes"
+            },
+            {
+              "id": "110373",
+              "description": "Ajuste na telemetria de ações da NF-e com a Sefaz"
+            },
+            {
+              "id": "110997",
+              "description": "Ajuste nas ações em lote para cancelamento de pedidos"
+            },
+            {
+              "id": "110550",
+              "description": "Ajuste no campo Valor Antidumping na DUIMP"
+            },
+            {
+              "id": "110932",
+              "description": "Ajuste na busca por Vendedor Principal na listagem de orçamentos"
+            },
+            {
+              "id": "111035",
+              "description": "Ajuste na ordenação de exibição de orçamentos por data de emissão"
+            },
+            {
+              "id": "111001",
+              "description": "Ajuste na movimentação em Transferência entre Locais de Estoque"
+            },
+            {
+              "id": "110838",
+              "description": "Ajuste no reprocessamento de vendedores após emissão e cancelamento"
+            },
+            {
+              "id": "110700",
+              "description": "Ajuste na exibição de dados do participante na impressão da DANFE"
+            },
+            {
+              "id": "110908",
+              "description": "Ajuste na atribuição de conta ao vincular participante no Pedido de Venda"
+            },
+            {
+              "id": "110771",
+              "description": "Ajuste na associação de produtos da NF-e ao pedido de compra"
+            },
+            {
+              "id": "110725",
+              "description": "Ajuste na exibição do Extrato de Movimentos de produtos"
+            },
+            {
+              "id": "110854",
+              "description": "Ajuste no saldo de insumos ao processar a ordem de produção"
+            },
+            {
+              "id": "110929",
+              "description": "Ajuste na geração de eventos RTC para notas abertas"
+            },
+            {
+              "id": "110984",
+              "description": "Ajuste na confirmação de cancelamento de eventos da Reforma Tributária"
+            },
+            {
+              "id": "110867",
+              "description": "Ajuste na funcionalidade de cálculo do IBS/CBS"
+            },
+            {
+              "id": "100680",
+              "description": "Ajuste nos relatórios de orçamento para exibição de campos de produtos"
+            },
+            {
+              "id": "110013",
+              "description": "Ajuste na chave de acesso por item em NFe de devolução segundo NT 2025.002"
+            },
+            {
+              "id": "110734",
+              "description": "Ajuste na atualização do saldo disponível ao empenhar produtos na OP"
+            },
+            {
+              "id": "110709",
+              "description": "Ajuste no desprocessamento de faturamento de RA"
+            },
+            {
+              "id": "110686",
+              "description": "Ajuste na alteração de códigos na regra de pagamento de orçamentos"
+            },
+            {
+              "id": "110740",
+              "description": "Ajuste na exibição do menu Pendências de Retorno no Estoque SQL"
+            },
+            {
+              "id": "110837",
+              "description": "Ajuste na associação de vendedores ao cadastrar orçamentos"
+            },
+            {
+              "id": "110782",
+              "description": "Ajuste na manutenção do vendedor secundário ao alterar cliente no orçamento"
+            },
+            {
+              "id": "110783",
+              "description": "Ajuste na vinculação do vendedor do usuário ao cadastrar orçamento"
+            },
+            {
+              "id": "110589",
+              "description": "Ajuste nas configurações gerais de Pedidos para equiparação com Compras"
+            },
+            {
+              "id": "109758",
+              "description": "Ajuste na exibição da memória de cálculo de IBS/CBS"
+            },
+            {
+              "id": "110628",
+              "description": "Ajuste no cálculo de vencimento de boletos com base na emissão da NFe"
+            },
+            {
+              "id": "110164",
+              "description": "Ajuste na base de cálculo do IBS e CBS em compras por importação"
+            },
+            {
+              "id": "109566",
+              "description": "Ajuste na exibição de documentos na movimentação de slot do pedido"
+            },
+            {
+              "id": "110352",
+              "description": "Ajuste na validação do vendedor secundário no cadastro de orçamento"
+            },
+            {
+              "id": "110324",
+              "description": "Ajuste na atribuição do vendedor padrão em documentos de venda"
+            },
+            {
+              "id": "110521",
+              "description": "Ajuste na aplicação de descontos em orçamentos"
+            },
+            {
+              "id": "110461",
+              "description": "Ajuste no preenchimento dos benefícios fiscais em informações adicionais"
+            },
+            {
+              "id": "110464",
+              "description": "Ajuste no controle da numeração em pedidos de compra"
+            },
+            {
+              "id": "110207",
+              "description": "Ajuste na conversão de quantidade ao alterar a unidade comercial"
+            },
+            {
+              "id": "110276",
+              "description": "Ajuste na manutenção do número externo na emissão de NF-e"
+            },
+            {
+              "id": "110289",
+              "description": "Ajuste na definição e atribuição de vendedor padrão"
+            },
+            {
+              "id": "110297",
+              "description": "Ajuste no salvamento do indicador padrão de formas de pagamento"
+            },
+            {
+              "id": "110305",
+              "description": "Ajuste no vínculo de vendedor padrão em documentos originados de RA"
+            },
+            {
+              "id": "110342",
+              "description": "Ajuste na atualização de desconto gerencial após alterações no orçamento"
+            },
+            {
+              "id": "110339",
+              "description": "Ajuste no cálculo de impostos na importação de propostas para pedidos"
+            },
+            {
+              "id": "110379",
+              "description": "Ajuste na leitura do perfil tributário em documentos de retorno de remessa"
+            },
+            {
+              "id": "106620",
+              "description": "Ajuste no relatório de Comissões x Regra de Pagamento"
+            },
+            {
+              "id": "110388",
+              "description": "Ajuste no cálculo do valor total em pedidos e orçamentos"
+            },
+            {
+              "id": "105732",
+              "description": "Ajuste na emissão de NF-e para ZFM e cálculo de impostos"
+            },
+            {
+              "id": "110208",
+              "description": "Ajuste na tributação ao importar pedidos via CSV"
+            },
+            {
+              "id": "109730",
+              "description": "Ajuste na criação de produtos na conferência de XML"
+            },
+            {
+              "id": "110009",
+              "description": "Ajuste no cadastro de vendedor em pedidos via orçamentos"
+            },
+            {
+              "id": "110211",
+              "description": "Ajuste no processamento de compensação após importação de XML"
+            },
+            {
+              "id": "110213",
+              "description": "Ajuste no cálculo do valor total do orçamento"
+            },
+            {
+              "id": "110249",
+              "description": "Ajuste no rateio de frete em orçamentos"
+            },
+            {
+              "id": "110012",
+              "description": "Ajuste na manutenção da descrição de produtos em orçamentos"
+            },
+            {
+              "id": "110024",
+              "description": "Ajuste na data de vencimento de parcelas financeiras"
+            },
+            {
+              "id": "109928",
+              "description": "Ajuste na emissão de NF-e de importação"
+            },
+            {
+              "id": "109910",
+              "description": "Ajuste no cálculo de IBS/CBS em Documentos de Terceiros"
+            },
+            {
+              "id": "109940",
+              "description": "Ajuste na leitura de contas padrão por forma de pagamento no ServiceDocument"
+            },
+            {
+              "id": "110011",
+              "description": "Ajuste no layout do DANFE para inclusão do valor total do orçamento"
+            },
+            {
+              "id": "110002",
+              "description": "Ajuste no vínculo de pedidos de compra na conferência de notas fiscais"
+            },
+            {
+              "id": "109547",
+              "description": "Ajuste na exclusão de fornecedores importados via XML"
+            },
+            {
+              "id": "109561",
+              "description": "Ajuste na exibição de datas de entrada e saída em pedidos e notas"
+            },
+            {
+              "id": "109562",
+              "description": "Ajuste no totalizador da coluna de custo na contagem de inventário"
+            },
+            {
+              "id": "109956",
+              "description": "Ajuste na impressão e edição de layouts de etiquetas de lotes"
+            },
+            {
+              "id": "108932",
+              "description": "Ajuste na geração da tag de e-mail no XML da NF-e"
+            },
+            {
+              "id": "109984",
+              "description": "Ajuste no cálculo de conversão de unidades em movimentações"
+            },
+            {
+              "id": "110046",
+              "description": "Ajuste nos valores ao alterar a forma de pagamento no orçamento"
+            },
+            {
+              "id": "110115",
+              "description": "Ajuste na gravação da tabela de preços no pedido de venda"
+            },
+            {
+              "id": "109911",
+              "description": "Ajuste na alteração do limite de crédito por estabelecimento"
+            },
+            {
+              "id": "104861",
+              "description": "Ajuste na validação de itens da carteira do cliente"
+            },
+            {
+              "id": "109604",
+              "description": "Ajuste na aplicação de CFOPs de exclusão na importação de XML"
+            },
+            {
+              "id": "109280",
+              "description": "Ajuste na geração do layout de boleto"
+            },
+            {
+              "id": "105958",
+              "description": "Ajuste no bloqueio de período no Estoque SQL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compras",
+      "name": "Compras",
+      "releases": [
+        {
+          "build": "2.2602.136.0",
+          "executable": "2.2602.62.0",
+          "tasks": [
+            {
+              "id": "111983",
+              "description": "Ajuste na distribuição por estabelecimento em Pedidos Gerenciais"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.95.0",
+          "executable": "2.2602.50.0",
+          "tasks": [
+            {
+              "id": "111345",
+              "description": "Ajuste na ordenação das operações na requisição de compras"
+            },
+            {
+              "id": "107772",
+              "description": "Ajuste na permissão de cancelamento em Solicitações de Produtos e Serviços"
+            },
+            {
+              "id": "110558",
+              "description": "Ajuste no preenchimento do layout bancário nas cotações"
+            },
+            {
+              "id": "109300",
+              "description": "Ajuste para vinculação de CT-e em pedidos de serviço"
+            },
+            {
+              "id": "110049",
+              "description": "Ajuste na criação e edição de pedidos gerenciais"
+            },
+            {
+              "id": "110040",
+              "description": "Ajuste no vínculo de pedido de serviço na emissão de nota fiscal"
+            },
+            {
+              "id": "109639",
+              "description": "Ajuste no rateio de múltiplos itens no Pedido"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pdv",
+      "name": "PDV",
+      "releases": [
+        {
+          "build": "2.2602.110.0",
+          "executable": "2.2602.7.0",
+          "tasks": [
+            {
+              "id": "111972",
+              "description": "Ajuste na inicialização do PDV pelo Launcher"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.104.0",
+          "executable": "2.2602.6.0",
+          "tasks": [
+            {
+              "id": "111874",
+              "description": "Ajuste nas chaves de acesso de NFC-e para a geração do SPED Fiscal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "servicos",
+      "name": "Serviços",
+      "releases": [
+        {
+          "build": "2.2602.141.0",
+          "executable": "2.2602.139.0",
+          "tasks": [
+            {
+              "id": "112371",
+              "description": "Ajuste na conversão da tag de valor líquido do RPS/DPS em templates"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.136.0",
+          "executable": "2.2602.131.0",
+          "tasks": [
+            {
+              "id": "110722",
+              "description": "Ajuste nas opções de pré-fatura e pré-DPS referente à NT 005"
+            },
+            {
+              "id": "111535",
+              "description": "Ajuste na NFS-e de locação referente à NT 009"
+            },
+            {
+              "id": "111539",
+              "description": "Ajuste nas regras de repasse e base de cálculo conforme a NT 009 v1.01"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.128.0",
+          "executable": "2.2602.118.0",
+          "tasks": [
+            {
+              "id": "112221",
+              "description": "Ajuste na atualização de informações da NFS-e de Duque de Caxias/RJ"
+            },
+            {
+              "id": "110759",
+              "description": "Ajuste no envio automático de e-mails na emissão de NFS-e"
+            },
+            {
+              "id": "110606",
+              "description": "Ajuste na validação de datas no processamento de contrato"
+            },
+            {
+              "id": "110718",
+              "description": "Ajuste na NT 005 para substituição de Fatura por NFS-e Nacional"
+            },
+            {
+              "id": "110611",
+              "description": "Ajuste na definição da data de referência ao concluir OS"
+            },
+            {
+              "id": "110182",
+              "description": "Ajuste no cadastro de modelo de contrato por grupo empresarial"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.122.0",
+          "executable": "2.2602.109.0",
+          "tasks": [
+            {
+              "id": "110242",
+              "description": "Ajuste na emissão de DPS e NFS-e para a Prefeitura de Aracaju"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.104.0",
+          "executable": "2.2602.102.0",
+          "tasks": [
+            {
+              "id": "111570",
+              "description": "Ajuste na exclusão de nota de fatura de locação"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.97.0",
+          "executable": "2.2602.100.0",
+          "tasks": [
+            {
+              "id": "109618",
+              "description": "Ajuste na consulta de DPS emitidas"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.95.0",
+          "executable": "2.2602.98.0",
+          "tasks": [
+            {
+              "id": "111537",
+              "description": "Ajuste no preenchimento de CST e cClassTrib conforme NT 009"
+            },
+            {
+              "id": "111852",
+              "description": "Ajuste na gravação da localidade de incidência do IBS/CBS na DPS"
+            },
+            {
+              "id": "109528",
+              "description": "Ajuste na emissão para optantes do Simples Nacional"
+            },
+            {
+              "id": "111492",
+              "description": "Ajuste nos filtros por estabelecimento em DPS e Notas Fiscais de Serviço"
+            },
+            {
+              "id": "111486",
+              "description": "Ajuste na vinculação de itens de serviço em notas fiscais"
+            },
+            {
+              "id": "111504",
+              "description": "Ajuste na inclusão de dados de borderô"
+            },
+            {
+              "id": "111503",
+              "description": "Ajuste na emissão de DPS com repasse de valores"
+            },
+            {
+              "id": "111387",
+              "description": "Ajuste na emissão de nota fiscal de serviço para a prefeitura de Saquarema"
+            },
+            {
+              "id": "110872",
+              "description": "Ajuste na exibição de NFS-e após emissão de DPS"
+            },
+            {
+              "id": "111192",
+              "description": "Ajuste na comunicação SSL da NFS-e GISS em Campos dos Goytacazes/RJ"
+            },
+            {
+              "id": "111083",
+              "description": "Ajuste no limite do campo senha para configuração de e-mail SMTP"
+            },
+            {
+              "id": "111074",
+              "description": "Ajuste na atualização de status de cancelamento de NFS-e"
+            },
+            {
+              "id": "110509",
+              "description": "Ajuste na identificação do tipo de ente na NFSe Nacional"
+            },
+            {
+              "id": "110946",
+              "description": "Ajuste na exclusão de Fatura de Locação"
+            },
+            {
+              "id": "108905",
+              "description": "Ajuste na regra de retenção de ISS por serviço"
+            },
+            {
+              "id": "109202",
+              "description": "Ajuste no vínculo dos campos de Discriminação de Serviços na NFS-e"
+            },
+            {
+              "id": "110765",
+              "description": "Ajuste no grupo de endereço da obra na emissão de DPS da NFS-e Nacional"
+            },
+            {
+              "id": "110255",
+              "description": "Ajuste no processo de conversão de pré-faturas em lote"
+            },
+            {
+              "id": "110640",
+              "description": "Ajuste na emissão de NFS-e para tomadores com múltiplas Inscrições Municipais"
+            },
+            {
+              "id": "110530",
+              "description": "Ajuste na geração do XML da NFS-e São Paulo para dados de imóvel e CNO"
+            },
+            {
+              "id": "110539",
+              "description": "Ajuste na emissão de DPS para Goiânia GO"
+            },
+            {
+              "id": "107932",
+              "description": "Ajuste na emissão de DPS para a prefeitura de Angra dos Reis"
+            },
+            {
+              "id": "109901",
+              "description": "Ajuste na impressão do CNO e CEI na NFS-e SP"
+            },
+            {
+              "id": "106253",
+              "description": "Ajuste na emissão de DPS para a prefeitura de Magé/RJ"
+            },
+            {
+              "id": "110074",
+              "description": "Ajuste de permissão de acesso ao cadastro de Bem Patrimonial"
+            },
+            {
+              "id": "107930",
+              "description": "Ajuste na emissão de DPS para a prefeitura de Nova Iguaçu"
+            },
+            {
+              "id": "110210",
+              "description": "Ajuste na visualização de rateios em contratos"
+            },
+            {
+              "id": "110227",
+              "description": "Ajuste na validação de cadastro de clientes do exterior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "locacoes",
+      "name": "Locações",
+      "releases": [
+        {
+          "build": "2.2602.128.0",
+          "executable": "2.2602.13.0",
+          "tasks": [
+            {
+              "id": "109920",
+              "description": "Ajuste na exibição dos dados de encerramento no contrato"
+            },
+            {
+              "id": "110560",
+              "description": "Ajuste na visualização de itens de faturas e títulos de crédito"
+            },
+            {
+              "id": "108990",
+              "description": "Ajuste na validação da data da viagem em relação ao pedido"
+            },
+            {
+              "id": "110214",
+              "description": "Ajuste nas opções exibidas na cópia de pedido"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.95.0",
+          "executable": "2.2602.12.0",
+          "tasks": [
+            {
+              "id": "109815",
+              "description": "Ajuste na data limite de licenciamento de locações"
+            },
+            {
+              "id": "109770",
+              "description": "Ajuste no cadastro de equipamentos em ordens de serviço"
+            },
+            {
+              "id": "110395",
+              "description": "Ajuste no vínculo de contrato em títulos de CT-e"
+            },
+            {
+              "id": "110191",
+              "description": "Ajuste na validação do campo código no cadastro de veículos"
+            },
+            {
+              "id": "110095",
+              "description": "Ajuste na filtragem de produtos por grupo no pedido"
+            },
+            {
+              "id": "110086",
+              "description": "Ajuste no cadastro e alteração de ordens de expedição"
+            },
+            {
+              "id": "110087",
+              "description": "Ajuste na exclusão de produto em pedido com liberação de entrega"
+            },
+            {
+              "id": "109895",
+              "description": "Ajuste na alteração do valor de produtos no pedido"
+            },
+            {
+              "id": "109922",
+              "description": "Ajuste no cadastro de responsável financeiro"
+            },
+            {
+              "id": "107396",
+              "description": "Ajuste nos e-mails do responsável financeiro em pedidos e contratos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crm",
+      "name": "CRM",
+      "releases": [
+        {
+          "build": "2.2602.136.0",
+          "executable": "2.2602.14.0",
+          "tasks": [
+            {
+              "id": "112174",
+              "description": "Ajuste na edição, gravação e impressão de propostas com serviços"
+            },
+            {
+              "id": "110509",
+              "description": "Ajuste no tipo de ente governamental (TpEnte) e referência da NFSe Nacional"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.128.0",
+          "executable": "2.2602.11.0",
+          "tasks": [
+            {
+              "id": "112174",
+              "description": "Ajuste na edição, gravação e impressão de propostas com produtos de serviço"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.95.0",
+          "executable": "2.2602.9.0",
+          "tasks": [
+            {
+              "id": "111567",
+              "description": "Ajuste na inicialização do aplicativo CRM"
+            },
+            {
+              "id": "110234",
+              "description": "Ajuste na visualização e impressão de contratos de pedidos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "migrador",
+      "name": "Migrador",
+      "releases": []
+    },
+    {
+      "id": "admin",
+      "name": "Admin",
+      "releases": [
+        {
+          "build": "2.2602.104.0",
+          "executable": "2.2602.15.0",
+          "tasks": [
+            {
+              "id": "110602",
+              "description": "Ajuste na automação do borderô de folha"
+            }
+          ]
+        },
+        {
+          "build": "2.2602.95.0",
+          "executable": "2.2602.13.0",
+          "tasks": [
+            {
+              "id": "111722",
+              "description": "Ajuste na gravação da personalização do sistema"
+            },
+            {
+              "id": "111647",
+              "description": "Ajuste na integração de empresas entre SIDMAG e Multinotas"
+            },
+            {
+              "id": "110826",
+              "description": "Ajuste no Webhook de baixa de títulos a pagar no Worker"
+            },
+            {
+              "id": "109816",
+              "description": "Ajuste no envio por e-mail da planilha de movimentos"
+            },
+            {
+              "id": "110665",
+              "description": "Ajuste na junção de participantes"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "last_generated_utc": "2026-12-04T17:56:50+00:00"
+}
