@@ -1,13 +1,27 @@
 {
   "schema_version": 1,
   "release_line": "2602",
-  "latest_build": "2.2602.154.0",
-  "download_url": "https://cdn.nasajon.com.br/instaladores/nsjInstaladorV2_2.2602.154.0.exe",
+  "latest_build": "2.2602.160.0",
+  "download_url": "https://cdn.nasajon.com.br/instaladores/nsjInstaladorV2_2.2602.160.0.exe",
   "modules": [
     {
       "id": "contabil",
       "name": "Contábil",
       "releases": [
+        {
+          "build": "2.2602.160.0",
+          "executable": "2.2602.106.0",
+          "tasks": [
+            {
+              "id": "112594",
+              "description": "Ajuste no cadastro de contas correntes no Dashboard de Contabilização"
+            },
+            {
+              "id": "112478",
+              "description": "Ajuste no vínculo tributário da DeRE ao alterar conta de lançamento"
+            }
+          ]
+        },
         {
           "build": "2.2602.154.0",
           "executable": "2.2602.103.0",
@@ -268,6 +282,16 @@
       "id": "financas",
       "name": "Finanças",
       "releases": [
+        {
+          "build": "2.2602.160.0",
+          "executable": "2.2602.155.0",
+          "tasks": [
+            {
+              "id": "112646",
+              "description": "Ajuste no tratamento da conta corrente na baixa de títulos"
+            }
+          ]
+        },
         {
           "build": "2.2602.154.0",
           "executable": "2.2602.151.0",
@@ -646,6 +670,24 @@
       "id": "scritta",
       "name": "Scritta",
       "releases": [
+        {
+          "build": "2.2602.160.0",
+          "executable": "2.2602.140.0",
+          "tasks": [
+            {
+              "id": "112411",
+              "description": "Ajuste no cálculo do DIFAL sobre aquisição de ativo imobilizado"
+            },
+            {
+              "id": "112593",
+              "description": "Ajuste no agendamento de download de documentos monitorados pelo Multinotas"
+            },
+            {
+              "id": "112616",
+              "description": "Ajuste na importação de NF-e de entrada com produtos já cadastrados"
+            }
+          ]
+        },
         {
           "build": "2.2602.154.0",
           "executable": "2.2602.135.0",
@@ -1102,6 +1144,72 @@
       "id": "persona",
       "name": "Persona",
       "releases": [
+        {
+          "build": "2.2602.160.0",
+          "executable": "2.2602.315.0",
+          "tasks": [
+            {
+              "id": "112773",
+              "description": "Ajuste na gravação de cálculos via Persona CLI"
+            },
+            {
+              "id": "112517",
+              "description": "Ajuste no cálculo do valor do Título 201"
+            },
+            {
+              "id": "112765",
+              "description": "Ajuste na geração do cálculo de rescisão"
+            },
+            {
+              "id": "112761",
+              "description": "Ajuste na definição de status dos títulos a pagar no Persona"
+            },
+            {
+              "id": "112740",
+              "description": "Ajuste no Painel eSocial no envio de eventos filtrados"
+            },
+            {
+              "id": "112560",
+              "description": "Ajuste na exclusão de aviso de recesso de estagiário e evento S-2230"
+            },
+            {
+              "id": "112677",
+              "description": "Ajuste na geração do registro trailer no arquivo SISPAG Sicoob"
+            },
+            {
+              "id": "112708",
+              "description": "Ajuste no cálculo de benefícios com Horário Especial"
+            },
+            {
+              "id": "112713",
+              "description": "Ajuste no preenchimento de ano na Exceção de Cálculo de Benefícios"
+            },
+            {
+              "id": "112643",
+              "description": "Ajuste no cálculo de rubricas para afastados por acidente de trabalho"
+            },
+            {
+              "id": "112697",
+              "description": "Ajuste no cálculo do período do DSR na folha de pagamento"
+            },
+            {
+              "id": "112468",
+              "description": "Ajuste no processamento do cálculo da folha de pagamento"
+            },
+            {
+              "id": "112696",
+              "description": "Ajuste nas casas decimais do registro manual de reajuste salarial"
+            },
+            {
+              "id": "112700",
+              "description": "Ajuste no relatório de salário líquido por tipo de pagamento"
+            },
+            {
+              "id": "112548",
+              "description": "Ajuste no percentual do reajuste salarial por motivo sindical"
+            }
+          ]
+        },
         {
           "build": "2.2602.154.0",
           "executable": "2.2602.297.0",
@@ -2999,6 +3107,20 @@
       "name": "Estoque",
       "releases": [
         {
+          "build": "2.2602.160.0",
+          "executable": "2.2602.72.0",
+          "tasks": [
+            {
+              "id": "112604",
+              "description": "Ajuste na validação da Inscrição Estadual na nota de importação"
+            },
+            {
+              "id": "112608",
+              "description": "Ajuste no posicionamento de campos no Dashboard de Unidades (Frações)"
+            }
+          ]
+        },
+        {
           "build": "2.2602.146.0",
           "executable": "2.2602.69.0",
           "tasks": [
@@ -3603,6 +3725,16 @@
       "name": "Compras",
       "releases": [
         {
+          "build": "2.2602.160.0",
+          "executable": "2.2602.72.0",
+          "tasks": [
+            {
+              "id": "112587",
+              "description": "Ajuste na navegação entre campos na negociação de cotações"
+            }
+          ]
+        },
+        {
           "build": "2.2602.136.0",
           "executable": "2.2602.62.0",
           "tasks": [
@@ -3678,6 +3810,20 @@
       "id": "servicos",
       "name": "Serviços",
       "releases": [
+        {
+          "build": "2.2602.160.0",
+          "executable": "2.2602.155.0",
+          "tasks": [
+            {
+              "id": "112683",
+              "description": "Ajuste na vinculação da nota fiscal ao pedido de aquisição de serviços"
+            },
+            {
+              "id": "112691",
+              "description": "Ajuste na impressão e envio por e-mail da Fatura de Locação"
+            }
+          ]
+        },
         {
           "build": "2.2602.141.0",
           "executable": "2.2602.139.0",
@@ -4062,5 +4208,5 @@
       ]
     }
   ],
-  "last_generated_utc": "2026-12-08T22:13:48+00:00"
+  "last_generated_utc": "2026-12-11T14:28:53+00:00"
 }
