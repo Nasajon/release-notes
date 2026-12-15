@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "release_line": "2602",
-  "latest_build": "2.2602.160.0",
-  "download_url": "https://cdn.nasajon.com.br/instaladores/nsjInstaladorV2_2.2602.160.0.exe",
+  "latest_build": "2.2602.163.0",
+  "download_url": "https://cdn.nasajon.com.br/instaladores/nsjInstaladorV2_2.2602.163.0.exe",
   "modules": [
     {
       "id": "contabil",
@@ -282,6 +282,20 @@
       "id": "financas",
       "name": "Finanças",
       "releases": [
+        {
+          "build": "2.2602.163.0",
+          "executable": "2.2602.158.0",
+          "tasks": [
+            {
+              "id": "111921",
+              "description": "Ajuste no histórico de alterações de títulos"
+            },
+            {
+              "id": "112646",
+              "description": "Ajuste na manutenção da conta corrente durante a baixa de títulos"
+            }
+          ]
+        },
         {
           "build": "2.2602.160.0",
           "executable": "2.2602.155.0",
@@ -670,6 +684,16 @@
       "id": "scritta",
       "name": "Scritta",
       "releases": [
+        {
+          "build": "2.2602.163.0",
+          "executable": "2.2602.144.0",
+          "tasks": [
+            {
+              "id": "112833",
+              "description": "Ajuste no crédito de PIS e COFINS na importação por encomenda"
+            }
+          ]
+        },
         {
           "build": "2.2602.160.0",
           "executable": "2.2602.140.0",
@@ -1144,6 +1168,28 @@
       "id": "persona",
       "name": "Persona",
       "releases": [
+        {
+          "build": "2.2602.163.0",
+          "executable": "2.2602.320.0",
+          "tasks": [
+            {
+              "id": "112723",
+              "description": "Ajuste na validação de vigência da jornada semanal conforme a EC 141/2026"
+            },
+            {
+              "id": "112721",
+              "description": "Ajuste na exibição da personalização na listagem sintética de empresas"
+            },
+            {
+              "id": "112729",
+              "description": "Ajuste na visualização do relatório de Custo Médio"
+            },
+            {
+              "id": "112741",
+              "description": "Ajuste para inclusão das categorias 305 e 306 em Outros Recebimentos"
+            }
+          ]
+        },
         {
           "build": "2.2602.160.0",
           "executable": "2.2602.315.0",
@@ -3107,6 +3153,20 @@
       "name": "Estoque",
       "releases": [
         {
+          "build": "2.2602.163.0",
+          "executable": "2.2602.73.0",
+          "tasks": [
+            {
+              "id": "112757",
+              "description": "Ajuste na geração de pendências do Workflow"
+            },
+            {
+              "id": "112754",
+              "description": "Ajuste na permissão de emissão de nota com título em atraso"
+            }
+          ]
+        },
+        {
           "build": "2.2602.160.0",
           "executable": "2.2602.72.0",
           "tasks": [
@@ -4208,5 +4268,5 @@
       ]
     }
   ],
-  "last_generated_utc": "2026-12-11T14:28:53+00:00"
+  "last_generated_utc": "2026-12-15T11:37:33+00:00"
 }
