@@ -1,13 +1,27 @@
 {
   "schema_version": 1,
   "release_line": "2602",
-  "latest_build": "2.2602.163.0",
-  "download_url": "https://cdn.nasajon.com.br/instaladores/nsjInstaladorV2_2.2602.163.0.exe",
+  "latest_build": "2.2602.169.0",
+  "download_url": "https://cdn.nasajon.com.br/instaladores/nsjInstaladorV2_2.2602.169.0.exe",
   "modules": [
     {
       "id": "contabil",
       "name": "Contábil",
       "releases": [
+        {
+          "build": "2.2602.169.0",
+          "executable": "2.2602.110.0",
+          "tasks": [
+            {
+              "id": "112688",
+              "description": "Ajuste no preenchimento da data de criação no Plano de Contas"
+            },
+            {
+              "id": "112847",
+              "description": "Ajuste na validação do desdobramento de empresas na DeRe"
+            }
+          ]
+        },
         {
           "build": "2.2602.160.0",
           "executable": "2.2602.106.0",
@@ -685,6 +699,16 @@
       "name": "Scritta",
       "releases": [
         {
+          "build": "2.2602.169.0",
+          "executable": "2.2602.149.0",
+          "tasks": [
+            {
+              "id": "112832",
+              "description": "Ajuste na importação da descrição detalhada da NFSe"
+            }
+          ]
+        },
+        {
           "build": "2.2602.163.0",
           "executable": "2.2602.144.0",
           "tasks": [
@@ -1168,6 +1192,36 @@
       "id": "persona",
       "name": "Persona",
       "releases": [
+        {
+          "build": "2.2602.169.0",
+          "executable": "2.2602.326.0",
+          "tasks": [
+            {
+              "id": "112782",
+              "description": "Ajuste no cálculo e geração do Fator R"
+            },
+            {
+              "id": "112807",
+              "description": "Ajuste na importação do evento S-2230 do eSocial"
+            },
+            {
+              "id": "112808",
+              "description": "Ajuste no relatório de Custos de Funcionários e cubos"
+            },
+            {
+              "id": "112839",
+              "description": "Ajuste na validação do evento S-1210 após importação de autônomos"
+            },
+            {
+              "id": "112770",
+              "description": "Ajuste na contabilização da provisão de férias com acerto"
+            },
+            {
+              "id": "112803",
+              "description": "Ajuste na apuração da devolução do eConsignado na folha semanal"
+            }
+          ]
+        },
         {
           "build": "2.2602.163.0",
           "executable": "2.2602.320.0",
@@ -4097,6 +4151,16 @@
       "name": "Locações",
       "releases": [
         {
+          "build": "2.2602.169.0",
+          "executable": "2.2602.17.0",
+          "tasks": [
+            {
+              "id": "112706",
+              "description": "Ajuste no vínculo de equipamentos e ordens de serviço em contratos"
+            }
+          ]
+        },
+        {
           "build": "2.2602.141.0",
           "executable": "2.2602.14.0",
           "tasks": [
@@ -4268,5 +4332,5 @@
       ]
     }
   ],
-  "last_generated_utc": "2026-12-15T11:37:33+00:00"
+  "last_generated_utc": "2026-12-16T13:16:52+00:00"
 }
