@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "release_line": "2602",
-  "latest_build": "2.2602.169.0",
-  "download_url": "https://cdn.nasajon.com.br/instaladores/nsjInstaladorV2_2.2602.169.0.exe",
+  "latest_build": "2.2602.171.0",
+  "download_url": "https://cdn.nasajon.com.br/instaladores/nsjInstaladorV2_2.2602.171.0.exe",
   "modules": [
     {
       "id": "contabil",
@@ -296,6 +296,16 @@
       "id": "financas",
       "name": "Finanças",
       "releases": [
+        {
+          "build": "2.2602.171.0",
+          "executable": "2.2602.162.0",
+          "tasks": [
+            {
+              "id": "112901",
+              "description": "Ajuste na alteração de serviço e forma de pagamento no Borderô"
+            }
+          ]
+        },
         {
           "build": "2.2602.163.0",
           "executable": "2.2602.158.0",
@@ -698,6 +708,16 @@
       "id": "scritta",
       "name": "Scritta",
       "releases": [
+        {
+          "build": "2.2602.171.0",
+          "executable": "2.2602.150.0",
+          "tasks": [
+            {
+              "id": "112804",
+              "description": "Ajuste no SPED Contribuições para atividade imobiliária"
+            }
+          ]
+        },
         {
           "build": "2.2602.169.0",
           "executable": "2.2602.149.0",
@@ -1192,6 +1212,16 @@
       "id": "persona",
       "name": "Persona",
       "releases": [
+        {
+          "build": "2.2602.171.0",
+          "executable": "2.2602.327.0",
+          "tasks": [
+            {
+              "id": "112860",
+              "description": "Ajuste na provisão do eConsignado nas férias em folha semanal"
+            }
+          ]
+        },
         {
           "build": "2.2602.169.0",
           "executable": "2.2602.326.0",
@@ -3207,6 +3237,16 @@
       "name": "Estoque",
       "releases": [
         {
+          "build": "2.2602.171.0",
+          "executable": "2.2602.79.0",
+          "tasks": [
+            {
+              "id": "112919",
+              "description": "Ajuste na transmissão do MDF-e"
+            }
+          ]
+        },
+        {
           "build": "2.2602.163.0",
           "executable": "2.2602.73.0",
           "tasks": [
@@ -4151,6 +4191,16 @@
       "name": "Locações",
       "releases": [
         {
+          "build": "2.2602.171.0",
+          "executable": "2.2602.18.0",
+          "tasks": [
+            {
+              "id": "104195",
+              "description": "Ajuste na finalização de OS de Troca e Retira"
+            }
+          ]
+        },
+        {
           "build": "2.2602.169.0",
           "executable": "2.2602.17.0",
           "tasks": [
@@ -4332,5 +4382,5 @@
       ]
     }
   ],
-  "last_generated_utc": "2026-12-16T13:16:52+00:00"
+  "last_generated_utc": "2026-12-18T16:23:45+00:00"
 }
