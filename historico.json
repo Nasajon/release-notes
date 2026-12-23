@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "release_line": "2602",
-  "latest_build": "2.2602.171.0",
-  "download_url": "https://cdn.nasajon.com.br/instaladores/nsjInstaladorV2_2.2602.171.0.exe",
+  "latest_build": "2.2602.184.0",
+  "download_url": "https://cdn.nasajon.com.br/instaladores/nsjInstaladorV2_2.2602.184.0.exe",
   "modules": [
     {
       "id": "contabil",
@@ -296,6 +296,32 @@
       "id": "financas",
       "name": "Finanças",
       "releases": [
+        {
+          "build": "2.2602.184.0",
+          "executable": "2.2602.189.0",
+          "tasks": [
+            {
+              "id": "112890",
+              "description": "Ajuste na associação de equipamentos aos contratos de locação"
+            },
+            {
+              "id": "112952",
+              "description": "Ajuste na gravação de cancelamento parcial em Títulos a Receber e a Pagar"
+            },
+            {
+              "id": "112736",
+              "description": "Ajuste no processamento do retorno de borderô eletrônico Bradesco CNAB 240"
+            },
+            {
+              "id": "111466",
+              "description": "Ajuste no preenchimento do campo DOCUMENTO em títulos de origem CTe"
+            },
+            {
+              "id": "112989",
+              "description": "Ajuste na exibição da alíquota de juros nos boletos"
+            }
+          ]
+        },
         {
           "build": "2.2602.171.0",
           "executable": "2.2602.162.0",
@@ -708,6 +734,20 @@
       "id": "scritta",
       "name": "Scritta",
       "releases": [
+        {
+          "build": "2.2602.184.0",
+          "executable": "2.2602.156.0",
+          "tasks": [
+            {
+              "id": "113090",
+              "description": "Ajuste no encerramento do sistema ao cancelar o login"
+            },
+            {
+              "id": "113028",
+              "description": "Ajuste na geração de títulos na importação de XML de NFS-e"
+            }
+          ]
+        },
         {
           "build": "2.2602.171.0",
           "executable": "2.2602.150.0",
@@ -1212,6 +1252,72 @@
       "id": "persona",
       "name": "Persona",
       "releases": [
+        {
+          "build": "2.2602.184.0",
+          "executable": "2.2602.354.0",
+          "tasks": [
+            {
+              "id": "112977",
+              "description": "Ajuste nos valores de Gilrat no resumo da GPS e prévia da DCTFweb"
+            },
+            {
+              "id": "113095",
+              "description": "Ajuste na gravação do cálculo de folha com grande volume de trabalhadores"
+            },
+            {
+              "id": "113092",
+              "description": "Ajuste na inicialização do Painel eSocial"
+            },
+            {
+              "id": "113047",
+              "description": "Ajuste no cálculo do INSS de múltiplos vínculos na parcela final do 13º"
+            },
+            {
+              "id": "112889",
+              "description": "Ajuste na integração de valores entre FGTS Digital e títulos gerados"
+            },
+            {
+              "id": "112909",
+              "description": "Ajuste no cálculo do FGTS mensal para rescisão com contribuição sindical"
+            },
+            {
+              "id": "112829",
+              "description": "Ajuste na exibição do campo Observações na Ficha Cadastral"
+            },
+            {
+              "id": "113045",
+              "description": "Ajuste no processamento de admissões com múltiplos grupos empresariais"
+            },
+            {
+              "id": "112996",
+              "description": "Ajuste no cadastro de empresas"
+            },
+            {
+              "id": "112982",
+              "description": "Ajuste na validação do evento S-2200 no eSocial"
+            },
+            {
+              "id": "112917",
+              "description": "Ajuste no assistente de redução de jornada para o evento S-2206"
+            },
+            {
+              "id": "112817",
+              "description": "Ajuste na gravação de competências da guia mista de FGTS"
+            },
+            {
+              "id": "112938",
+              "description": "Ajuste no cálculo da remuneração disponível para Crédito eConsignado"
+            },
+            {
+              "id": "112929",
+              "description": "Ajuste na utilização de negação em fórmulas"
+            },
+            {
+              "id": "112809",
+              "description": "Ajuste na lista de motivos de afastamento do evento S-2230 do eSocial"
+            }
+          ]
+        },
         {
           "build": "2.2602.171.0",
           "executable": "2.2602.327.0",
@@ -3237,6 +3343,32 @@
       "name": "Estoque",
       "releases": [
         {
+          "build": "2.2602.184.0",
+          "executable": "2.2602.88.0",
+          "tasks": [
+            {
+              "id": "113051",
+              "description": "Ajuste na abertura de Compra de Mercadoria e Nota Manual de Entrada"
+            },
+            {
+              "id": "112899",
+              "description": "Ajuste na validação do CFOP 1933 e na associação de pedido de compra à NF"
+            },
+            {
+              "id": "112964",
+              "description": "Ajuste na visualização do relatório de Saldo de Produtos"
+            },
+            {
+              "id": "113044",
+              "description": "Ajuste no carregamento do tipo de Nota de Débito e Crédito em NF-e"
+            },
+            {
+              "id": "112915",
+              "description": "Ajuste no preenchimento da tag indDest em NF-e de devolução de venda"
+            }
+          ]
+        },
+        {
           "build": "2.2602.171.0",
           "executable": "2.2602.79.0",
           "tasks": [
@@ -3965,6 +4097,28 @@
       "name": "Serviços",
       "releases": [
         {
+          "build": "2.2602.184.0",
+          "executable": "2.2602.189.0",
+          "tasks": [
+            {
+              "id": "112602",
+              "description": "Ajuste na inclusão de item não recorrente em contrato"
+            },
+            {
+              "id": "112599",
+              "description": "Ajuste no faturamento de item não recorrente de contrato no Serviços SQL"
+            },
+            {
+              "id": "112473",
+              "description": "Ajuste na exclusão de Pedidos de Serviços"
+            },
+            {
+              "id": "112930",
+              "description": "Ajuste na emissão de DPS para aluguel de equipamentos"
+            }
+          ]
+        },
+        {
           "build": "2.2602.160.0",
           "executable": "2.2602.155.0",
           "tasks": [
@@ -4191,6 +4345,20 @@
       "name": "Locações",
       "releases": [
         {
+          "build": "2.2602.184.0",
+          "executable": "2.2602.21.0",
+          "tasks": [
+            {
+              "id": "113084",
+              "description": "Ajuste no tempo limite de consulta da grade de contratos do Locações"
+            },
+            {
+              "id": "112794",
+              "description": "Ajuste na exibição dos itens de faturamento do contrato no Serviços"
+            }
+          ]
+        },
+        {
           "build": "2.2602.171.0",
           "executable": "2.2602.18.0",
           "tasks": [
@@ -4382,5 +4550,5 @@
       ]
     }
   ],
-  "last_generated_utc": "2026-12-18T16:23:45+00:00"
+  "last_generated_utc": "2026-12-23T21:21:50+00:00"
 }
